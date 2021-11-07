@@ -110,12 +110,20 @@ In 2016, a company called Ottomotto developed Otto Truck which achieved the long
 Between 2016-2021, Tesla company is being one of the leading companies in autonomous vehicle industry. They improved the Autopilot technology which they published in 2005. One of the reasons behind their success is powerful sets of vision processing. They use Deep Neural Network to  operate visual processing techniques. In addition to Autopilot technology, they also developed Autosteer+ and Start Summon technologies to have full of self-driving capability. [12]
 
 In this section, we explained which samples do autonomous-vehicle industry have and how far we have come in this area. It can be seen that the autonomous vehicle industry includes variety of technologies, and vehicles can be used for different purposes. Since in our project we are aiming to use autonomous vehicles for providing security, in 3. Autonomous Vehicles in Defence Industry section, we examined military approaches, products and algorithms that has been developed in recent years. Therefore, we focused on unmanned ground vehicles (UGV). 
+<br>
+![Figure 2: History of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/History_Chart.png)
+<br>
+_Figure 2: History of Autonomous Cars_
 ***
 
 Autonomous Vehicles in Defence Industry
 
 ***
 We observed that Defence Industry companies has been using autonomous vehicles, drones, and many other autonomous systems recently. That is why, we aimed to develop a system which can be used for high security required facilities or protection of a certain area. In this section, we will provide examples of both Turkish and foreign countries’ products that belong to autonomous-vehicle and UGV concepts. In below table, we summarized the vehicles that we explained in this section; hence, the summarize form can be observed in following figure. 
+<br>
+![Figure 3: Summarize of UGVs](https://github.com/eylulceng/project_image/blob/main/summarize_of_ugvs.png)
+<br>
+_Figure 3: Summarize of UGVs_
 ***
 
 Turkish Defence Industry Products
@@ -186,6 +194,10 @@ Goals for Perception
 
 ***
 The objects can be separated in two main sections: Static and Dynamic. Static objects refer to objects which are stabilized and do not move. On the other hand, dynamic objects refer to continuously moving objects such as pedestrians, other cars, wheelers, etc. Object types can be observed from following figure.
+<br>
+![Figure 4: Static and Dynamic Objects](https://github.com/eylulceng/project_image/blob/main/static_and_dynamic_objects.png)
+<br>
+_Figure 4: Static and Dynamic Objects_
 ***
 
 Challenges of Perception
@@ -223,7 +235,10 @@ RADAR technology is known as laser imaging detection (light detection) and rangi
 In below table, we summarize advantages and disadvantages of each sensor we described. 
 <br>
 It can be observed that, three techniques have their own weak and powerful sides. Therefore, it would be better if we can combine three of them. That is why, we can conclude that vehicles are just like humans. Humans do not have only a sensor. They see, touch, taste, smell and hear. When these abilities are working simultaneously, we say that this person is healthy.
-
+<br>
+![Figure 5: Pros and Cons of Sensors](https://github.com/eylulceng/project_image/blob/main/pros_and_cons_of_sensors.png)
+<br>
+_Figure 5: Pros and Cons of Sensors_
 ***
 
 Safety of Autonomous-Vehicles
@@ -232,6 +247,10 @@ Safety of Autonomous-Vehicles
 Today's autonomous vehicles make their movements using sensors. They solve difficult tasks with machine learning. Although high-accuracy algorithms in Machine Learning have emerged recently, automotive software is still insufficient to solve problems such as security standards, interpretability, validation, and performance rankings.
 The development of safety-critical systems for autonomous vehicles is based on strict safety methodologies, design, and analysis to prevent hazards in the event of a malfunction. There are 2 main safety standards used worldwide to address the safety of electrical and electronic components, these are ISO26262 and ISO/PAS 21448. Through these standards, they must apply software development, system, and hardware methodologies.
 With the use of machine learning in such systems, it is an inevitable fact that these models reveal gaps in security standards in current engineering applications. Many examples of these gaps are discussed on the security of our machine learning, considering factors such as official verification and traceability of design code. (Salay, Queiroz and Czarnecki 2017).
+<br>
+![Figure 6: Standarts for Safety of Autonomous Vehicles](https://github.com/eylulceng/project_image/blob/main/safety_of_autonomous_vehicles.png)
+<br>
+_Figure 6: Standarts for Safety of Autonomous Vehicles_
 ***
 
 ISO 26262 Standard
@@ -255,6 +274,10 @@ Methods for Self-Driving
 ***
 Self-driving cars may be the future of transportation, but we do not really know whether it is safer than nonautonomous driving or not. Automakers are spending billions each year to develop self-propelled cars. But it turned out from different studies that people are more concerned than enthusiastic about the appearance of this new technology
 When autonomous vehicles are operated without automation and partially automated or highly automated, security becomes a major challenge between the interaction between human and autonomous vehicle. In the full automation mode, the reliability of the software and hardware come to the fore as a very critical issue.
+<br>
+![Figure 7: Autonomous Levels](https://github.com/eylulceng/project_image/blob/main/autonomous_levels.png)
+<br>
+_Figure 7: Autonomous Levels_
 These levels are very useful as with these we can keep track of what happens when we move from human-driven cars to fully automated ones. This transition will have enormous consequences for our lives, our work, and our future travels. As autonomous driving options are widespread, the most advanced detection, vision, and control technologies allow cars to detect and monitor all objects around the car, relying on real-time object measurements.
 
 In the 5th level, it is used in the form of full autonomous. It has possibilities that can provide serious convenience to our lives in this transition. Autonomous driving options are common, so cars are the most advanced sensing, vision, and control technologies to detect and track all objects around the car based on real time object measurements. Vehicles perform autonomous driving with a multi-disciplinary engineering approach.
@@ -266,6 +289,10 @@ Methods for Detecting Objects
 
 ***
 Object Detection can be defined as identifying the object with boundaries. To be able to detect objects, there are some well-known algorithms and techniques. In this subsection, we analyzed these solutions and aimed to decide algorithm that we will use in our project. For all algorithms, strengths and weaknesses table is stated. The algorithms that we analyzed are stated in following figure.[29]
+<br>
+![Figure 8: Object Detection Algorithms](https://github.com/eylulceng/project_image/blob/main/object_detection_algorithms.png)
+<br>
+_Figure 8: Object Detection Algorithms_
 ***
 
 CNN
@@ -273,6 +300,10 @@ CNN
 ***
 CNN which is known as Convolutional Neural Network object detection algorithm is used for image recognition. In this method, we select different regions from different parts of an image and try to classify the presence of an object in that specific region. However, CNN algorithm can choose limited number of regions. 
 Therefore, since number of regions can be huge, this algorithm fails. That is why, alternative solutions are developed. [30] In following figure, strengths and weaknesses of CNN algorithm is given.
+<br>
+![Figure 9: Strengths and Weaknesses of CNN](https://github.com/eylulceng/project_image/blob/main/cnn.png)
+<br>
+_Figure 9: Strengths and Weaknesses of CNN_
 ***
 
 R-CNN
@@ -280,24 +311,42 @@ R-CNN
 ***
 To discard the problem of choosing many regions, R-CNN which refers to Region Based Convolutional Neural Network uses selective search to indicate candidate regions. Therefore, it searches for possible target areas. After 2000 regions are indicated, each of them uses CNN separately and their bounding boxes and classes will be predicted. Since in selective search the number of 2000 is a fixed number, it makes algorithm slower. In selective search, algorithm first receives images as an input, then, it creates sub-segmentations which means we have multiple regions in image. Finally, it gathers similar regions together. These regions refer to final locations of objects. 
 In following figure, strengths and other weaknesses of CNN algorithm is given.[31]
+<br>
+![Figure 10: Strengths and Weaknesses of R-CNN](https://github.com/eylulceng/project_image/blob/main/rcnn.png)
+<br>
+_Figure 10: Strengths and Weaknesses of R-CNN_
 ***
 
 FAST R-CNN
 
 ***
 As it is mentioned in its name, Fast R-CNN is the faster algorithm than R-CNN. It is because we  do not have to feed 2000 regions each time. Instead, a CNN (convolution operation) is applied to an entire image and feature map is generated from it. After feature map is generated, ROI (Region of Interest) is created using selective search. For each object detection, ROI extracts a fixed-length feature vector from feature map.[32] Using this ROI feature vector, algorithm uses softmax function to predict the class of region and identifying bounding box’s values.[30] In following figure, strengths and other weaknesses of CNN algorithm is given.
+<br>
+![Figure 11: Strengths and Weaknesses of Fast R-CNN](https://github.com/eylulceng/project_image/blob/main/fast_rcnn.png)
+<br>
+_Figure 11: Strengths and Weaknesses of Fast R-CNN_
 ***
 
 FASTER R-CNN
 
 ***
 Faster R-CNN is faster than Fast R-CNN, because it does not use selective search anymore. Instead of doing that, it uses Region Proposal Network which provides feature map directly. Therefore, we do not have to search for feature map any longer. In this way, algorithm works much faster.[30] In following figure, both strengths and weaknesses of Faster R-CNN algorithm are stated.
+<br>
+![Figure 12: Strengths and Weaknesses of Faster R-CNN](https://github.com/eylulceng/project_image/blob/main/faster_rcnn.png)
+<br>
+_Figure 12: Strengths and Weaknesses of Faster R-CNN_
 ***
 
 YOLO
 
 ***
 YOLO (You Look Only Once) algorithm is very different from previous techniques. It is trained to implement bounding box prediction and classification at the same time. That is why, YOLO algorithm is even faster than Faster R-CNN algorithm. However, YOLO has similarity with previous algorithms as well. They all use bounding box regression. We stated that YOLO is fastest algorithm, yet, it has some drawbacks as well. If objects are close to each other YOLO may fail because each grid cannot have more than 2 bounding boxes. In addition, it has trouble with detecting small objects due to spatial limitations.[31]
+
+<br>
+![Figure 13: Strengths and Weaknesses of YOLO](https://github.com/eylulceng/project_image/blob/main/yolo.png)
+<br>
+_Figure 13: Strengths and Weaknesses of YOLO_
+
 When we examined all these algorithms, we had to decide which one is more important for us, speed, or accuracy. If we choose YOLO, we may have trouble with wrong or missing detections, and it would cause fatal problems. On the other hand, algorithm must work as much as fast since commanders must be warned as soon as possible. Therefore, we will look for best decision considering these issues. [33]
 ***
 
@@ -309,6 +358,12 @@ Comparison of Algorithms and Techniques
 Comparison of Model Prediction Speeds
 
 ***
+
+<br>
+![Figure 14: Prediction Speeds for Deep Object Detectors](https://github.com/eylulceng/project_image/blob/main/comparison_time.png)
+<br>
+_Figure 14: Prediction Speeds for Deep Object Detectors_
+
 In above table, Models are compared in terms of prediction speed. It can be observed that YOLO architecture predicts objects as the fastest.[34]
 In above table, the VGG stands for the Visual Geometry Group of the VGG16 algorithm, and the value 16 in it means that there are 16 layers in total in the algorithm. There are 138 million parameters in this network. There is also SimpleNet which is an algorithm consisting of 13 layers using the CNN algorithm. In addition to above algorithms, there are other alternatives as well like MobileNets, SSD, etc. MobileNets are used to present an efficient class of vision models in embedded and mobile applications. It creates efficient parameters between latency and accuracy. They can be built lots of types such as embedding, recognizing, and classification. There is also SSD (Single-shot Detector) algorithm which predicts objects and find locations of them. At the end of the algorithm, we will receive probability of being object, location of object with coordinates, and width & height of bounding box as outputs. This algorithm is like YOLO since both find objects in single shot as it can be seen from how its named. Therefore, it can be stated that region proposal algorithms have better accuracy but slower run time. On the other hand, SSD and YOLO algorithms have good accuracy with faster run time.
 ***
@@ -316,6 +371,11 @@ In above table, the VGG stands for the Visual Geometry Group of the VGG16 algori
 Comparison of Sensors Under Different Weather Conditions
 
 ***
+<br>
+![Figure 15: Sensors with different weather conditions](https://github.com/eylulceng/project_image/blob/main/weather_conditions.png)
+<br>
+_Figure 15: Sensors with different weather conditions_
+
 In above table, it is stated that each sensor acts differently based on weather conditions. Since in our project, we are aiming to use our vehicle in all seasons, we will be careful while choosing our sensor. In the table, red color refers to Bad, yellow color refers to Average, and green color refers to good results.[35]
 ***
 
@@ -324,10 +384,26 @@ Comparison between YOLO and other Object Detection Algorithms
 ***
 In a review, researchers shared the results of object detection algorithms performance. The first related table is given at following figure.[36] 
 
+<br>
+![Figure 16: Comparison between Object Detection Algorithms](https://github.com/eylulceng/project_image/blob/main/comparison_between_algorithms.png)
+<br>
+_Figure 16: Comparison between Object Detection Algorithms_
+
 As it can be observed from above table, YOLO provides less accuracy compared to Fast R-CNN or Faster R-CNN algorithms. In addition, according to FPS values, we can state that YOLO algorithm works much faster than Faster R-CNN algorithm. There is another chart that supports above table: 
+
+<br>
+![Figure 17: Accuracy Comparison between Fast R-CNN and YOLO](https://github.com/eylulceng/project_image/blob/main/comparison2.png)
+<br>
+_Figure 17: Accuracy Comparison between Fast R-CNN and YOLO_
 
 ***
 In above chart, it can be observed that Fast R-CNN gives more accurate results compared to YOLO algorithm. Therefore, when it comes to speed, YOLO algorithm is better. On the other hand, when it comes to accuracy, CNN methods work better. Hence, their combination gives good results as is shown in below figure.
+
+<br>
+![Figure 18: Combination of YOLO and Fast R-CNN](https://github.com/eylulceng/project_image/blob/main/comparison3.png)
+<br>
+_Figure 18: Combination of YOLO and Fast R-CNN_
+
 ***
 From above table, it is stated that YOLO itself is less successful than combination of Fast R-CNN and YOLO. We will choose the most appropriate technique by considering these tables and values.
 ***
