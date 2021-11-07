@@ -232,13 +232,14 @@ When we compare LIDAR with camera and RADAR, we observed that LIDAR is the only 
 <br>
 RADAR technology is known as laser imaging detection (light detection) and ranging. It can be basically broken down into receiver and transmitter. Radio waves are reflected when they see an object.[27] Additionally, RADARS can work in bad weathers as well. In this point, we can say that they are better than cameras and LIDAR. However, they do not have range information and resolution at range. Additionally, it cannot detect objects as well as camera does. Therefore, it might have trouble while identifying what the object really is.
 <br>
-In below table, we summarize advantages and disadvantages of each sensor we described. 
-<br>
-It can be observed that, three techniques have their own weak and powerful sides. Therefore, it would be better if we can combine three of them. That is why, we can conclude that vehicles are just like humans. Humans do not have only a sensor. They see, touch, taste, smell and hear. When these abilities are working simultaneously, we say that this person is healthy.
+In below table, we summarize advantages and disadvantages of each sensor we described.
 <br>
 ![Figure 5: Pros and Cons of Sensors](https://github.com/eylulceng/project_image/blob/main/pros_and_cons_of_sensors.png)
 <br>
 _Figure 5: Pros and Cons of Sensors_
+<br>
+It can be observed that, three techniques have their own weak and powerful sides. Therefore, it would be better if we can combine three of them. That is why, we can conclude that vehicles are just like humans. Humans do not have only a sensor. They see, touch, taste, smell and hear. When these abilities are working simultaneously, we say that this person is healthy.
+
 ***
 
 Safety of Autonomous-Vehicles
