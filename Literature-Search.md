@@ -235,7 +235,7 @@ RADAR technology is known as laser imaging detection (light detection) and rangi
 In below table, we summarize advantages and disadvantages of each sensor we described.
 <br>
 ![Figure 5: Pros and Cons of Sensors
-(https://github.com/eylulceng/project_image/blob/main/pros_and_cons_of_sensors.png)
+![Figure5](https://user-images.githubusercontent.com/93280951/140937552-23989f85-55eb-420b-8136-05c84983376b.png)
 <br>![Figure 5: Pros and Cons of Sensors](C:\Users\ali\Deskto\Figure5.png)
 _Figure 5: Pros and Cons of Sensors_
 It can be observed that, three techniques have their own weak and powerful sides. Therefore, it would be better if we can combine three of them. That is why, we can conclude that vehicles are just like humans. Humans do not have only a sensor. They see, touch, taste, smell and hear. When these abilities are working simultaneously, we say that this person is healthy.
