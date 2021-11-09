@@ -237,7 +237,6 @@ In below table, we summarize advantages and disadvantages of each sensor we desc
 ![Figure 5: Pros and Cons of Sensors](https://github.com/eylulceng/project_image/blob/main/pros_and_cons_of_sensors.png)
 <br>
 _Figure 5: Pros and Cons of Sensors_
-<br>
 It can be observed that, three techniques have their own weak and powerful sides. Therefore, it would be better if we can combine three of them. That is why, we can conclude that vehicles are just like humans. Humans do not have only a sensor. They see, touch, taste, smell and hear. When these abilities are working simultaneously, we say that this person is healthy.
 
 ***
