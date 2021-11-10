@@ -1,11 +1,21 @@
 # Autonomous Vehicle Literature Review (LR)
-> Ali BOZDOĞAN, Aleyna DEDE, Eylül ERDOĞAN
-> Department of Computer Engineering, Cankaya University, Nov 7, 2021
+<table align="center">
+<td align="center">
+<h3>
+<b>
+Ali BOZDOĞAN, Aleyna DEDE, Eylül ERDOĞAN 
+<br>
+Department of Computer Engineering, 
+Cankaya University, Nov 7, 2021
+</b>
+</h3>
+</td>
+</table>
 
 ***
 
 
-* Introduction
+* [Introduction](1)
 * History of Autonomous Vehicles	
 * Autonomous Vehicles in Defence Industry	
   * Turkish Defence Industry Products
@@ -54,7 +64,7 @@ Autonomous vehicles are generated using different equipment including sensors, r
 On this project, we aimed to provide safety of an area using autonomous vehicle. There are many high security facilities which use soldiers, cameras, laser-beams, etc. However, if autonomous systems are used for security situations, many benefits would arise. Therefore, we will develop a system which takes tour around of the facility/area and detects are there any suspicious or dangerous objects. Therefore, it will make reconnaissance and surveillance around critical facilities. In this way, we believe that this system will prevent incoming military attacks and inform military when there is an emergency. 
 ***
 
-**<h1> Introduction </h1>**
+**<h1> Introduction </h1>** [1]
 
 ***
 Autonomous vehicles are actively developing and being used in the world day by day. In the Introduction part of our report, we will provide general information about autonomous vehicles. Autonomous vehicles are cars that can move without the need for any intervention, thanks to their unmanned driving and object detection systems. These vehicles can detect objects around them by using camera, radar and lidar technologies and help us to get clear images. Autonomous vehicles detect the positions of objects in the environment using various sensors. The vehicle is driven by examining the data from these various sensors in the computer system. Unmanned vehicles, which provide convenience and safer life to our lives, are becoming more and more common. Our aim in this project is developing a system which provides security using autonomous vehicle. While doing that, we will keep our soldiers safe and decrease the human power. It will detect dangerous objects which can be guns, remote control, suspicious people based on timing and other factors. We believe that it is an efficient approach for defense and military systems since it provides information in hazardous situations. 
