@@ -489,7 +489,7 @@ With this project, we are determined and excited to develop a national unmanned 
 ***
 [1] First Autonomous Vehicle Sample, “The History of Self-driving Cars” [Online].
 Available:
-
+https://www.digitaltrends.com/cars/history-of-self-driving-cars-milestones/
 [Accessed 25 October 2021].
 
 [2] Idea of First Autonomous Car, “The History of Self-driving Cars” [Online].
@@ -631,7 +631,7 @@ https://www.researchgate.net/publication/336010399_A_Review_of_Sensor_Technologi
 [Accessed 31 October 2021].
 
 [36] Article about comparison between Object Detection Methods “Note for YOLOV1” [Online]. Available:
-https://medium.com/@arashilen/note-for-yolo-v1-98e00c4915e5
+[[36]](https://medium.com/@arashilen/note-for-yolo-v1-98e00c4915e5)
 [Accessed 1 November 2021].
 
 ***
