@@ -18,8 +18,8 @@ Cankaya University, Nov 7, 2021
 
 
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-introduction-">Introduction</a>
-* History of Autonomous Vehicles	
-* Autonomous Vehicles in Defence Industry	
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-history-of-autonomous-vehicles-">History of Autonomous Vehicles</a>	
+* <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#autonomous-vehicles-in-defence-industry">Autonomous Vehicles in Defence Industry</a>	
   * Turkish Defence Industry Products
     * Tarantula UGV
     * ACROB UGV	
@@ -80,7 +80,7 @@ Level 5: Level 5 known as a Complete Automation which is the level that no human
 <br>
 <br>
 
-![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
+<div align ="center" </div> <img src="https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png" alt="HTML tutorial">
 <br>
 Figure 1: Levels of Autonomous Cars
 ***
