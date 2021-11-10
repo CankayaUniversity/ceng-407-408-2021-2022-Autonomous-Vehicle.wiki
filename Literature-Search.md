@@ -80,7 +80,7 @@ Level 5: Level 5 known as a Complete Automation which is the level that no human
 <br>
 <br>
 
-## ### ![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
+![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
 <br>
  _Figure 1: Levels of Autonomous Cars_
 ***
@@ -489,7 +489,7 @@ With this project, we are determined and excited to develop a national unmanned 
 ***
 [1] First Autonomous Vehicle Sample, “The History of Self-driving Cars” [Online].
 Available:
-https://www.digitaltrends.com/cars/history-of-self-driving-cars-milestones/
+
 [Accessed 25 October 2021].
 
 [2] Idea of First Autonomous Car, “The History of Self-driving Cars” [Online].
