@@ -15,7 +15,7 @@ Cankaya University, Nov 7, 2021
 ***
 
 
-* [Introduction](1)
+* Introduction
 * History of Autonomous Vehicles	
 * Autonomous Vehicles in Defence Industry	
   * Turkish Defence Industry Products
