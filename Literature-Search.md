@@ -78,9 +78,9 @@ Level 5: Level 5 known as a Complete Automation which is the level that no human
 <br>
 <br>
 
-![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
-<br>
-_Figure 1: Levels of Autonomous Cars_
+                       ![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
+                       <br>
+                       _Figure 1: Levels of Autonomous Cars_
 ***
 
 In this Literature Review report, we have 9 sections which are given in order. In 1.Introduction section, we described our project scope and what will be explained in the rest of the report. In 2.History of Autonomous Vehicles section, we analyzed autonomous vehicles which are developed from 1925 to 2021. Afterwards, we provided samples from Defence Industry products in 3.Autonomous Vehicles in Defence Industry section. Next, we described perception and provide summarized information related perception in 4.Object Detection with Perception section. We also stated safety issues regarding autonomous vehicles in next section. Afterwards, in 6. Solution and Algorithms section, we described detailed solutions, techniques and algorithms related to technology that we will be using in this project. Next, in 7. Previous Works and Articles section, we stated articles that we used while writing this literature review. We also shared which comparisons and techniques that we possibly use during the development of project. Then, we summarized solutions and techniques which are explained in the report. Finally, in 9.Conclusion section, we also stated summarized version of our project scope and what will be implementing during the development process.
