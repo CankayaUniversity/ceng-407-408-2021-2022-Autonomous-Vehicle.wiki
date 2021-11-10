@@ -1,3 +1,5 @@
+> > 
+***
 # Autonomous Vehicle Literature Review (LR)
 <table align="center">
 <td align="center">
@@ -78,7 +80,7 @@ Level 5: Level 5 known as a Complete Automation which is the level that no human
 <br>
 <br>
 
-                 ![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
+![Figure 1: Levels of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png)
 <br>
  _Figure 1: Levels of Autonomous Cars_
 ***
@@ -631,3 +633,5 @@ https://www.researchgate.net/publication/336010399_A_Review_of_Sensor_Technologi
 [36] Article about comparison between Object Detection Methods “Note for YOLOV1” [Online]. Available:
 https://medium.com/@arashilen/note-for-yolo-v1-98e00c4915e5
 [Accessed 1 November 2021].
+
+***
