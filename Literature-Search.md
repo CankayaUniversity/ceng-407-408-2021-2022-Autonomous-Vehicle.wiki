@@ -20,7 +20,7 @@ Cankaya University, Nov 7, 2021
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-introduction-">Introduction</a>
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-history-of-autonomous-vehicles-">History of Autonomous Vehicles</a>	
 * <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#autonomous-vehicles-in-defence-industry">Autonomous Vehicles in Defence Industry</a>	
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-turkish-defence-industry-products-">Turkish Defence Industry Products</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">Turkish Defence Industry Products</a>
   * Turkish Defence Industry Products
     * Tarantula UGV
     * ACROB UGV	
