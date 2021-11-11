@@ -21,42 +21,41 @@ Cankaya University, Nov 7, 2021
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-history-of-autonomous-vehicles-">History of Autonomous Vehicles</a>	
 * <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#autonomous-vehicles-in-defence-industry">Autonomous Vehicles in Defence Industry</a>	
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">Turkish Defence Industry Products</a>
-  * Turkish Defence Industry Products
-    * Tarantula UGV
-    * ACROB UGV	
-    * O-İKA 2 UGV
-    * ALPAN and BARKAN UGVs	
-  * Foreign Defence Industry Products	
-    * Uran-9 UCGV	
-    * The Gladiator TUGV	
-    * Miloš UGV	
-* Object Detection with Perception	
-  * Requirements for Perception	
-    * Definition of Perception	
-    * Goals for Perception
-    * Challenges of Perception	
-    * Solutions to Challenges of Perception	
-    * Sensors of Perception
-* Safety of Autonomous-Vehicles
-  * ISO 26262 Standard
-  * ISO/PAS 21448 Standard
-* Methods and Algorithms
-  * Methods for Self-Driving
-  * Methods for Detecting Objects
-   * CNN
-   * R-CNN
-   * FAST R-CNN
-   * FASTER R-CNN
-   * YOLO
-  * Comparison of Algorithms and Techniques
-   * Comparison of Model Prediction Speeds
-   * Comparison of Sensors Under Different Weather Conditions
-   * Comparison between YOLO and other Object Detection Algorithms
-* Previous Works and Articles
-* Summary
-  * Technology Used
-* Conclusion
-* References
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">Tarantula UGV</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">ACROB UGV</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">O-İKA 2 UGV</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#turkish-defence-industry-products">ALPAN and BARKAN UGVs</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">Foreign Defence Industry Products</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">Uran-9 UCGV</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">The Gladiator TUGV</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">Miloš UGV</a>
+* <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#object-detection-with-perception">Object Detection with Perception</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Requirements for Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Definition of Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception"Goals for Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception"Challenges of Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Solutions to Challenges of Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Sensors of Perception</a>
+* <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#safety-of-autonomous-vehicles">Safety of Autonomous-Vehicles</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#iso-26262-standard">ISO 26262 Standard</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#isopas-21448-standard">ISO/PAS 21448 Standard</a>
+* <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-and-algorithms">Methods and Algorithms</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-self-driving">Methods for Self-Driving</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">Methods for Detecting Objects</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">CNN</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">R-CNN</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">FAST R-CNN</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">FASTER R-CNN</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#methods-for-detecting-objects">YOLO</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#comparison-of-algorithms-and-techniques">Comparison of Algorithms and Techniques</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#comparison-of-algorithms-and-techniques">Comparison of Model Prediction Speeds</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#comparison-of-algorithms-and-techniques">Comparison of Sensors Under Different Weather Conditions</a>
+   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#comparison-of-algorithms-and-techniques">Comparison between YOLO and other Object Detection Algorithms</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#previous-works-and-articles">Previous Works and Articles</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#summary">Summary</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#technology-used">Technology Used</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#conclusion">Conclusion</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#references">References</a>
 
 
 **<h1> Abstract </h1>**
