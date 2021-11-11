@@ -80,7 +80,7 @@ Level 5: Level 5 known as a Complete Automation which is the level that no human
 <br>
 <br>
 
-<div align ="center" </div> <img src="https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/project_image/blob/main/levels_of_selfdriving.png" alt="HTML tutorial"> 
 <br>
 Figure 1: Levels of Autonomous Cars
 </div>
