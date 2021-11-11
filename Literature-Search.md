@@ -86,8 +86,6 @@ Figure 1: Levels of Autonomous Cars
 </div>
 <br>
 
-
-
 In this Literature Review report, we have 9 sections which are given in order. In 1.Introduction section, we described our project scope and what will be explained in the rest of the report. In 2.History of Autonomous Vehicles section, we analyzed autonomous vehicles which are developed from 1925 to 2021. Afterwards, we provided samples from Defence Industry products in 3.Autonomous Vehicles in Defence Industry section. Next, we described perception and provide summarized information related perception in 4.Object Detection with Perception section. We also stated safety issues regarding autonomous vehicles in next section. Afterwards, in 6. Solution and Algorithms section, we described detailed solutions, techniques and algorithms related to technology that we will be using in this project. Next, in 7. Previous Works and Articles section, we stated articles that we used while writing this literature review. We also shared which comparisons and techniques that we possibly use during the development of project. Then, we summarized solutions and techniques which are explained in the report. Finally, in 9.Conclusion section, we also stated summarized version of our project scope and what will be implementing during the development process.
 ***
 
@@ -128,9 +126,12 @@ Between **2016-2021**, Tesla company is being one of the leading companies in au
 
 In this section, we explained which samples do autonomous-vehicle industry have and how far we have come in this area. It can be seen that the autonomous vehicle industry includes variety of technologies, and vehicles can be used for different purposes. Since in our project we are aiming to use autonomous vehicles for providing security, in 3. Autonomous Vehicles in Defence Industry section, we examined military approaches, products and algorithms that has been developed in recent years. Therefore, we focused on unmanned ground vehicles (UGV). 
 <br>
-![Figure 2: History of Autonomous Cars](https://github.com/eylulceng/project_image/blob/main/History_Chart.png)
+
+<div align ="center" ><img src="https://github.com/eylulceng/project_image/blob/main/History_Chart.png" alt="HTML tutorial"> 
 <br>
-_Figure 2: History of Autonomous Cars_
+Figure 2: History of Autonomous Cars
+</div>
+
 ***
 
 **<h1>Autonomous Vehicles in Defence Industry</h1>**
