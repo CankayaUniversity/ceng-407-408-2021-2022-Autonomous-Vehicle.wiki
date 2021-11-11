@@ -326,7 +326,6 @@ Object Detection can be defined as identifying the object with boundaries. To be
 <br>
 Figure 8: Object Detection Algorithms
 </div>
-<br>
 
 ***
 
@@ -341,7 +340,6 @@ Therefore, since number of regions can be huge, this algorithm fails. That is wh
 <br>
 Figure 9: Strengths and Weaknesses of CNN
 </div>
-<br>
 
 ***
 
@@ -356,7 +354,6 @@ In following figure, strengths and other weaknesses of CNN algorithm is given.[3
 <br>
 Figure 10: Strengths and Weaknesses of R-CNN
 </div>
-<br>
 
 ***
 
