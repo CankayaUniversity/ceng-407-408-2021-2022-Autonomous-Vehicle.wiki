@@ -32,8 +32,8 @@ Cankaya University, Nov 7, 2021
 * <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#object-detection-with-perception">Object Detection with Perception</a>
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Requirements for Perception</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Definition of Perception</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception"Goals for Perception</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception"Challenges of Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Goals for Perception</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Challenges of Perception</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Solutions to Challenges of Perception</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#requirements-for-perception">Sensors of Perception</a>
 * <a href = "https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#safety-of-autonomous-vehicles">Safety of Autonomous-Vehicles</a>
