@@ -431,6 +431,7 @@ Figure 15: Sensors with different weather conditions
 </div>
 <br>
 In above table, it is stated that each sensor acts differently based on weather conditions. Since in our project, we are aiming to use our vehicle in all seasons, we will be careful while choosing our sensor. In the table, red color refers to Bad, yellow color refers to Average, and green color refers to good results.[35]
+
 ***
 
 **Comparison between YOLO and other Object Detection Algorithms**
