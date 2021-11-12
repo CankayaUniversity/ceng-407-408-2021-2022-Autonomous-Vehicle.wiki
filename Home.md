@@ -18,16 +18,21 @@ You can read all the documentation and follow the preparation process of our pro
 ## Team Members
 
 ***
-Ali BOZDOĞAN
+**Ali BOZDOĞAN**
 <br>
 [c1717009@student.cankaya.edu.tr](https://webmailstudent.cankaya.edu.tr/)
 
-Aleyna DEDE 
+**Aleyna DEDE**
 <br>
 [c1711019@student.cankaya.edu.tr](https://webmailstudent.cankaya.edu.tr/)
 
-Eylül ERDOĞAN
+**Eylül ERDOĞAN**
 <br>
 [c1711025@student.cankaya.edu.tr](https://webmailstudent.cankaya.edu.tr/)
+
+***
+
+### **Advisor**
+Dr. Instructor Serdar ARSLAN
 
 ***
