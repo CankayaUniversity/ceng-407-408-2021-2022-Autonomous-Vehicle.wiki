@@ -627,6 +627,7 @@ https://www.techbriefs.com/component/content/article/tb/stories/blog/37699
 [26] Camera Sensor “Advantages and disadvantages of sensors” [Online]. Available:
 https://en.wikipedia.org/wiki/Lidar 
 [Accessed 31 October 2021].
+
 [27] Definition of LIDAR “What is LIDAR Technology” [Online]. Available:
 https://autocrypt.io/camera-radar-lidar-comparison-three-types-of-sensors/ 
 [Accessed 31 October 2021].
