@@ -53,4 +53,108 @@ Cankaya University, Dec 4, 2021
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">Software Quality Attributes</a>
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-introduction-">References</a>
 
+**<h1> Introduction </h1>**
 
+***
+Autonomous vehicles are automobiles that are capable of self-driving which means there is no need for any human intervention since vehicle detects road and surrounding objects with the help of control systems. These systems include sensors such as ultrasonic, LIDAR, RADAR, etc. Hence, it uses artificial intelligence augmented systems to be able to give the low-level decisions. Additionally, it uses object detection algorithms to be able to avoid them and operate tasks using its camera which can continuously send a video. Even more, these systems are started to be used in defence industries frequently. We believe that such systems will be even more common in the future since it does not require any human power and protects humans from risky situations. There are multiple samples of autonomous cars which have different usage purposes. Our project is going to be used for surveillance and to make reconnaissance. Additionally, it can be used as a spy since it has a capability to transmit real time stream to commander’s monitor. In this section of the report, we explained our purpose, scope of our project, intended audience features, glossary and finally overview of our SRS document. 
+***
+
+**<h2>Purpose of This Document</h2>**
+
+***
+In this project, our goal is to develop a system that supplies security by using unmanned ground vehicle. This unmanned ground vehicle will keep our soldiers safe and reduce soldiers’ strength. Moreover, it detects dangers such as guns, suspicious persons, and unexpected situations using timing, sensors, and other factors. It provides instant information when it observes hazards. In this way, we plan to prevent dangers faster, and to reduce the loss of life. While doing the project, we design to provide diverse software requirements such as Artificial Intelligence, Deep Learning, Machine Learning, and Object Detection for unmanned ground vehicle. In the continuation of the project, we aim to test this unmanned ground vehicle by simultaneously completing the hardware of the vehicle. We aim to determine the vision and detection with the data coming from the distance, sound, and camera systems on the autonomous vehicle, and to bring the received data to the best possible solution by combining these sensors. While the vehicle is driving in a certain area, it will detect objects by object detection and report situations that it deems dangerous. In this area, it will drive thanks to artificial intelligence. This SRS document contains the project requirements, and Software Requirements Specification for autonomous vehicle task.
+***
+
+**<h2>Intended Audience and Reading Suggestions</h2>**
+
+***
+This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. Before reading this document, it is recommended to read our Literature Review Report to understand which concepts our project includes, possible algorithms and techniques. It will provide an overview of our product. This report focuses on requirement specification of the project and overall description of the system. 
+***
+
+**<h2>Scope of the Project</h2>**
+
+***
+In our project, it is aimed to develop national unmanned ground vehicle which acts as a spy or guardian of a field. Therefore, our project will not be only self-driving car, it will also be able to detect objects which can be threads, enemies, suspicious objects, or events. As soon as vehicle detects suspicious event, it will warn commanders via its application. As a warning method, vehicle will inform commander with time and distance data as well. In this way, upcoming attacks can be prevented.  Also, our vehicle is going to be operated in either manual or autonomous mode. Therefore, commanders can easily direct it to battlefield or critical facility for observation without risking any human being’s life. Since it can be used via remote control, one of its usage purposes is spying the enemy field. To handle these implementations, we will combine multiple engineering disciplines. Since our car should be moving both autonomous and manual, we will get to know which board or sensor to use. At this part of development process, hardware tools are used frequently. For object detection and self-driving part, we will use Machine Learning and Artificial Intelligence concepts to implement detecting and self-driving algorithms. In both part of our project, we will be using a combination of hardware and software.   
+Our system will include:
+<br>
+•	Object Detection for upcoming threads
+<br>
+•	Object Detection for spying 
+<br>
+•	Capability of autonomous and manual driving 
+<br>
+***
+
+**<h2>Glossary (Definitions, Acronyms, and Abbreviations)</h2>**
+
+***
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/glossary.jpeg" > 
+<br>
+
+</div>
+***
+
+**<h2>References</h2>**
+
+***
+We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.
+***
+
+**<h2>Overview of Document</h2>**
+
+***
+The document consists of 3 main titles.
+<br>
+•	The first title gives information about the document, such as the articles used as references and the terms used in the article.
+<br>
+•	The second title introduces the system. Function properties used, user classes Characteristics and requirements for creating the system.
+<br>
+•	The last title gives a detailed introduction to the requirements, such as the interface requirements used and the explanation of the requirements in detail.
+**<h1> Overall Description </h1>**
+
+***
+This part will clarify of the principal aspect of Autonomous Vehicles system and necessities.
+***
+
+**<h2>Product Perspective</h2>**
+
+***
+Our system includes multiple hardware and software subsystems. Since we are aiming to introduce our system as a product, we used multiple hardware tools as well. On the other hand, our project includes two main computer science concepts: detection algorithms and autonomous systems. For these techniques, we will be using different programming languages such as Python, Java, and C/C++. In addition, there different tools and IDEs that is used for development process. In this section, we summarized that what features are included as hardware and software. Since our project is a vehicle, we used 4 wheels, 4 motors for each wheel, AA battery enclosure and screws.[1] We also used L298N Motor module for motors and wires to handle connections. As a software development IDE, we use Arduino and Spyder. We use Arduino Uno board to be able to run our code on the vehicle. Vehicle’s moving parts mostly implemented in Arduino board. For object detection, we use ESP-32 CAM board with FTDI programmer to access our local network to be able to send video continuously. The detailed explanation of these boards and other hardware products will be given at 3.1.2. Hardware Interfaces section. Vehicle can operate in both manual and autonomous modes. 
+For both modes, we used HC-SR04 Ultrasonic Sensor to avoid objects on the road. We assembled a HC-06 Bluetooth module which provides wireless serial communication. When this module assembled with our vehicle, it can be operated with controllers if our vehicle is in manual mode. For autonomous mode, we use servo motor as well. To monitor detections and real time video, we create an application that can be accessed using the same Wi-fi or Internet connection. Commanders or Controller soldiers are also able to control vehicle through this app with buttons.  
+<br>
+In below table, we stated what are the features of our vehicle, summarized explanation, and which tools we will use as software and hardware.
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/product_perspective.png" > 
+<br>
+
+</div>
+***
+
+**<h2>Product Functions</h2>**
+
+***
+**Detection of Moving and Still Objects:** The system detects the silhouette and the person using its own algorithm. Thanks to this algorithm, it can distinguish moving and still objects. The vehicle gives the moving objects as feedback to the system.
+**Environmental monitoring:** Thanks to the hardware and software on the vehicle, it will be able to autonomously monitor and control the environment 24/7. When an obstacle or dangerous situation is detected, the monitoring is decided accordingly.
+**Object Tracking:** The system has hardware and software to track all objects. The system has an algorithm that can tag harmful and harmless objects. It will reflect harmful or potentially harmful objects on the screen in red labels.
+**Warning System:** The system sends harmful or potentially harmful objects to the host computer as feedback. It also notifies it with sound and light warning systems to draw attention to its surroundings.
+**Route Determination:** The system determines its route to scan its surroundings in 360°. When it detects harmful or potentially harmful objects during the route, it decides its route to follow these objects.
+**Detecting Harmful and Harmless Objects:** The system can distinguish harmful or harmless objects within itself. For example, if a weapon-like object is detected in the hand of a person, it will label it as harmful and give a warning.
+**Vehicle Identification:** After the system detects the vehicles, it detects how long the vehicles have stopped at that location thanks to the timer in it. It directly informs the system of foreign and large vehicles. It also gives a warning to the system on approaching vehicles.
+***
+
+**<h2>User Classes and Characteristics</h2>**
+
+***
+In this section, actors of our project are listed. There are 6 different actors in our project. Each actor’s tasks are described.
+***
+
+**Controller as a Soldier**
+
+***
+Controller is a soldier or commander who is responsible of moving the vehicle manually. 	Tasks of controller are given below:
+<br>
+•	Controls the vehicle via remote control.
+<br>
+•	Informs commander when detection warning arises.
+<br>
+•	Observes enemy battlefield.
