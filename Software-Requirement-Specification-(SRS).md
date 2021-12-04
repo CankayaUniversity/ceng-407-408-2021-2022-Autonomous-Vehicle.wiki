@@ -536,7 +536,7 @@ In below table, all use cases are explained briefly. Detailed explanation is giv
 
 ***
 
-**<h2>Constraints</h2>**
+**<h2>Non-Functional Requirements</h2>**
 
 ***
 
