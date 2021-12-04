@@ -326,11 +326,7 @@ In this section, we listed what are the dependencies and assumptions our system 
 
 ***
 
-***
-
 **<h2>Interface Requirements</h2>**
-
-***
 
 ***
 
@@ -367,9 +363,12 @@ We will be developing the autonomous vehicle as a prototype. Therefore, we use A
 ***
 There are two methods that we used while communicating between our UGV and application.
 <br> 
+
 1)	Bluetooth 
-<br>
+
+
 2)	Wi-Fi
+
 <br>
 Using these two techniques, we control our vehicle manually and inform commanders when there is an emergency.
 
@@ -545,8 +544,6 @@ In this part of the report, we stated non-functional requirements of the project
 
 ***
 
-***
-
 **Performance Requirements**
 
 ***
@@ -555,8 +552,6 @@ In this part of the report, we stated non-functional requirements of the project
 <br>
 
 </div>
-
-***
 
 ***
 
@@ -571,8 +566,6 @@ In this part of the report, we stated non-functional requirements of the project
 
 ***
 
-***
-
 **Security Requirements**
 
 ***
@@ -584,17 +577,14 @@ In this part of the report, we stated non-functional requirements of the project
 
 ***
 
-***
-
 **Software Quality Attributes**
 
 ***
+
 <div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/software_quality_attributes.jpeg" > 
 <br>
 
 </div>
-
-***
 
 ***
 
