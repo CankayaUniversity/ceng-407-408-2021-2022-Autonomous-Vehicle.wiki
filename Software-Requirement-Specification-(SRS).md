@@ -53,6 +53,8 @@ Cankaya University, Dec 4, 2021
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#foreign-defence-industry-products">Software Quality Attributes</a>
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Literature-Search#-introduction-">References</a>
 
+***
+
 **<h1> Introduction </h1>**
 
 ***
@@ -88,10 +90,12 @@ Our system will include:
 **<h2>Glossary (Definitions, Acronyms, and Abbreviations)</h2>**
 
 ***
+
 <div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/glossary.jpeg" > 
 <br>
 
 </div>
+
 ***
 
 **<h2>References</h2>**
@@ -128,24 +132,41 @@ In below table, we stated what are the features of our vehicle, summarized expla
 <br>
 
 </div>
+
 ***
 
 **<h2>Product Functions</h2>**
 
 ***
+<br>
+
 **Detection of Moving and Still Objects:** The system detects the silhouette and the person using its own algorithm. Thanks to this algorithm, it can distinguish moving and still objects. The vehicle gives the moving objects as feedback to the system.
+<br>
+
 **Environmental monitoring:** Thanks to the hardware and software on the vehicle, it will be able to autonomously monitor and control the environment 24/7. When an obstacle or dangerous situation is detected, the monitoring is decided accordingly.
+<br>
+
 **Object Tracking:** The system has hardware and software to track all objects. The system has an algorithm that can tag harmful and harmless objects. It will reflect harmful or potentially harmful objects on the screen in red labels.
+<br>
+
 **Warning System:** The system sends harmful or potentially harmful objects to the host computer as feedback. It also notifies it with sound and light warning systems to draw attention to its surroundings.
+<br>
+
 **Route Determination:** The system determines its route to scan its surroundings in 360°. When it detects harmful or potentially harmful objects during the route, it decides its route to follow these objects.
+<br>
+
 **Detecting Harmful and Harmless Objects:** The system can distinguish harmful or harmless objects within itself. For example, if a weapon-like object is detected in the hand of a person, it will label it as harmful and give a warning.
+<br>
+
 **Vehicle Identification:** After the system detects the vehicles, it detects how long the vehicles have stopped at that location thanks to the timer in it. It directly informs the system of foreign and large vehicles. It also gives a warning to the system on approaching vehicles.
+
 ***
 
 **<h2>User Classes and Characteristics</h2>**
 
 ***
 In this section, actors of our project are listed. There are 6 different actors in our project. Each actor’s tasks are described.
+
 ***
 
 **Controller as a Soldier**
@@ -158,3 +179,142 @@ Controller is a soldier or commander who is responsible of moving the vehicle ma
 •	Informs commander when detection warning arises.
 <br>
 •	Observes enemy battlefield.
+
+***
+
+**Defender&Attacker Team**
+
+***
+
+Defender&Attacker Team refers to group of soldiers which shows up when there is an emergency. 
+	 Tasks of defender&attacker team are given below:
+<br>
+•	When the detection warning received, team shall come to area and prevent overcoming attacks.
+<br>
+•	When attack arises, team shall defend the facility.
+<br>
+•	Team may attack enemy battlefield based on intelligence received by our vehicle.
+
+***
+
+**Technician**
+
+***
+
+Technician refers to an employee who is responsible of technical issues of the UGV. 
+	Tasks of defender&attacker team are given below:
+<br>
+•	Checks UGV’s battery status.
+<br>
+•	Updates batteries regularly.
+<br>
+•	Provides service when there is a damage on UGV.
+
+***
+
+**Commander**
+
+***
+
+The commander is the authority person who makes the necessary plans on the battlefield and takes the responsibility of the soldiers. 
+Tasks of commander is given below:
+<br>
+•	Updates plans or creates new plans based on performance monitoring on the battlefield or around a critical facility.
+<br>
+•	Controlling the vehicle using controllers in case of an emergency or necessary situation.
+<br>
+•	Commands military units.
+
+***
+
+**Enemy as Human & Object**
+
+***
+
+It refers to all kinds of dangerous, offensive, harmful objects or enemies on the battlefield. Tasks of enemy as human and object are given below:
+<br>
+•	Bring dangerous objects such as weapons, tanks, explosives to the battlefield.
+<br>
+•	Harming vehicles, people, battlefield using hazardous materials.
+<br>
+•	Being on the battlefield as enemy troops.
+<br>
+•	Engaging in suspicious behavior.
+
+***
+
+**UGV**
+
+***
+
+Unmanned Ground Vehicle ensures the security of the battlefield.
+Tasks of unmanned ground vehicle is given below:
+<br>
+•	Drives unmanned on the battlefield.
+<br>
+•	Detects objects, guns, and suspicious persons.
+<br>
+•	Reports suspicious situations that have been there for longer than normal conditions.
+<br>
+•	Being on the battlefield as enemy troops.
+<br>
+•	Notifies when it sees a dangerous situation.
+
+***
+
+**<h2>Operating Environment</h2>**
+
+***
+
+The features of the vehicle must be as follows in order to fulfill the relevant functions:
+<br>
+•	Power supply continuously so that it can be 24/7
+<br>
+•	Camera, warning system, network connection and processor capacity to process images and make decisions
+<br>
+•	Having powertrain and wheels to move
+Related features will be tested in real time field and can be played on.
+
+***
+
+**<h2>Constraints</h2>**
+
+***
+
+This system moves by itself and detects objects in a certain area. It decides for itself whether there is a suspicious situation or not. If it decides on the suspicious situation, it will report it. This system is designed to ensure the safety of soldiers. For this reason, it is very important that it always works correctly. There are some cases where this system requires constraints.
+<br>
+•	If the system cannot identify the objects in milliseconds, the system should give a message about the identification.
+<br>
+•	The system may not be able to select objects clearly in a foggy environment, so it should give a warning.
+<br>
+•	The system can give notifications for non-dangerous objects even though they appear dangerous. For example, it can detect a toy gun as if it were a real gun. In this case, the controller needs scrutiny.
+<br>
+•	Since our autonomous-vehicle is operates a source-code, it can be hacked, and additional security issues can arise. To eliminate this situation, the control will be carried out using controllers. Thus, cyber-attacks will be prevented.
+<br>
+•	Hardware components of the system may be damaged. In such a restriction, the system will give a warning. The system will act according to the commander's assessment.
+<br>
+•	Camera must connect 2.4 GHz Wi-Fi instead of 5 GHz.
+
+***
+
+**<h2>Dependencies and Assumptions</h2>**
+
+***
+
+In this section, we listed what are the dependencies and assumptions our system has, and we stated brief explanation for each of them.
+
+**Environment Conditions:** Our system will operate when environmental factors are regular. System may fail when there is a bad weather, holes, scope, etc. We also assume that path of UGV is separated with obstacles.
+
+**Operating System:** The system will be supported by Windows 10 and GNU Linux. For mobile application where real time video will be monitored, system must be in Android 4.0.3. and upper versions’ platforms. For IOS, the version must be IOS 7.0 as a minimum version. IOS and Android devices cover 99% of the smart phone market, therefore, other operating systems are ignored. Smart phone must have at least Bluetooth 2.0 protocol to perform control manually. Additionally, system must have minimum 2.4GHz communication frequency. Also, Wi-fi direct should be supported since camera sends video using LAN.
+
+**Hardware:** There are several hardware modules which are required for operation of UGV. Bluetooth-Serial module board can be both HC06 and HC05. Arduino board type must be Uno(R3) or Nano. There must be exactly 4 wheels and motors which are wired to each wheel. For autonomous mode, L298N motor module must be used. Ultrasonic Sensor HC-SR04 must be assembled for avoiding objects in a road. In addition, any small servo motor will be enough for autonomous operation of vehicle. ESP32-CAM module must be also provided to send videos via Wi-fi. To be able to upload code, there must be either FTDI programmer or Arduino board. All these systems must be assembled appropriately to perform tasks.
+
+
+
+**Software:** To be able to build our programs, there must be Arduino IDE and compiler for other programming languages as well. It could be Visual Studio Code which supports most of the popular languages or Spyder IDE which is a preferable choice when it comes to Python. We assume compiler for necessary language is exists.
+
+**Range of Remote Control and Camera:** To be able to control vehicle the distance between vehicle and controller must be at most 10 meters. On the other hand, ESP32 Camera can send videos from approximately 20 meters away.
+
+**Battery:** We assume that system has 4 x AA batteries to supply Arduino IDE. There must be additional power supply for Camera which can be both power bank and battery. For FTDI Programmer, supplying voltage via 5V or 3.3V is a major necessity. 
+
+**System Security:** While continuously video sent from the ESP32 Camera, both smart phone and camera module will be connected to same IP address. Therefore, anyone who knows Wi-fi address and password can access to system and watch the video. That is why, password must not be easily brute forced or guessed.
