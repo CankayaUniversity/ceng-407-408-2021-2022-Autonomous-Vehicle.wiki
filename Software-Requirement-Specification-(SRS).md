@@ -387,7 +387,7 @@ In this part of the report, we stated functional requirements of the project.
 
 <div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_diagram.png" alt="HTML tutorial" > 
 <br>
-Figure 2: Use Case Diagram
+Figure 1: Use Case Diagram
 </div>
 
 ***
