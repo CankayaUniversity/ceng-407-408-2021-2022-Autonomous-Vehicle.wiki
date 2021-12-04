@@ -318,3 +318,218 @@ In this section, we listed what are the dependencies and assumptions our system 
 **Battery:** We assume that system has 4 x AA batteries to supply Arduino IDE. There must be additional power supply for Camera which can be both power bank and battery. For FTDI Programmer, supplying voltage via 5V or 3.3V is a major necessity. 
 
 **System Security:** While continuously video sent from the ESP32 Camera, both smart phone and camera module will be connected to same IP address. Therefore, anyone who knows Wi-fi address and password can access to system and watch the video. That is why, password must not be easily brute forced or guessed.
+
+***
+
+**<h1> Requirement Specification </h1>**
+
+***
+
+***
+
+**<h2>Interface Requirements</h2>**
+
+***
+
+***
+
+**User Interfaces**
+
+***
+User interface of our application and system will be in English. Additionally, it will be understandable and easy to use. In the application, we will state a part which is separated for real time sent video. Also, both manual and self-driving tasks can be operated via our application. For manual driving, there will be arrows which represents movement directions of UGV. When a thread or enemy is detected, commander will be informed with a warning message that is displayed on application. In conclusion, user will be capable of operating vehicle and observe the outputs that is received from UGV.
+
+***
+
+**Hardware Interfaces**
+
+***
+In below table, we stated all hardware products that we used in our system. Their explanations and visualizations are also given.[2]
+
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/hardware_interfaces.png" > 
+<br>
+
+</div>
+
+***
+
+**Software Interfaces**
+
+***
+
+We will be developing the autonomous vehicle as a prototype. Therefore, we use Arduino Uno board on the vehicle. For this board, we use Arduino IDE version 8.1.12 in its software interface. Moreover, we use diverse software tools such as Python, Spyder IDE, and C/C++ programming languages. We downloaded Bluetooth RC Controller software from the Google Play Store for the Bluetooth system. Depending on the software we will develop, we can evolve this application in our own application.
+
+***
+
+**Communication Interfaces**
+
+***
+There are two methods that we used while communicating between our UGV and application.
+<br> 
+1)	Bluetooth 
+<br>
+2)	Wi-Fi
+<br>
+Using these two techniques, we control our vehicle manually and inform commanders when there is an emergency.
+
+***
+
+**<h2>Detailed Description of Functional Requirements</h2>**
+
+***
+In this part of the report, we stated functional requirements of the project.
+
+***
+
+**Use Case Diagram**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_diagram.png" alt="HTML tutorial" > 
+<br>
+Figure 2: Use Case Diagram
+</div>
+
+***
+
+**Use Cases**
+
+***
+In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/summarized.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 1: Control Vehicle**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_1.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 2: Inform Commander**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_2.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 3: Attack when it is necessary**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_3.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 4: Defend Facility**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_4.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 5: Provide Service**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_5.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 6: Observe Enemy & Enemy Battle**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_6.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 7: Control Units**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_7.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 8: Attempt Attack**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_8.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 9: Perform Self-Driving**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_9.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 10: Drive Manually**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_10.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 11: Detect Objects**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_11.png" > 
+<br>
+
+</div>
+
+***
+
+**Scenario 12: Give Reports**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_12.png" > 
+<br>
+
+</div>
