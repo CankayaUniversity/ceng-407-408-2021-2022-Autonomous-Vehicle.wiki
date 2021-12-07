@@ -386,7 +386,7 @@ In this part of the report, we stated functional requirements of the project.
 
 ***
 
-<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/diagram.png" alt="HTML tutorial" > 
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/diagram_son.png" alt="HTML tutorial" > 
 <br>
 Figure 1: Use Case Diagram
 </div>
@@ -398,7 +398,7 @@ Figure 1: Use Case Diagram
 ***
 In below table, all use cases are explained briefly. Detailed explanation is given as subsections for each use case.
 
-<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/summarized.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/use_case_ozet.png" > 
 <br>
 
 </div>
@@ -571,7 +571,7 @@ In this part of the report, we stated non-functional requirements of the project
 
 ***
 
-<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/security_requirements.jpeg" > 
+<div align ="center" ><img src="https://github.com/eylulceng/srs-pictures/blob/main/security_req.png" > 
 <br>
 
 </div>
