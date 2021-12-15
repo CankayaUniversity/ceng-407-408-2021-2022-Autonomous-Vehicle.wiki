@@ -34,6 +34,6 @@ You can read all the documentation and follow the preparation process of our pro
 ***
 
 ### **Advisor**
-[Dr. Instructor Serdar ARSLAN](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorSerdarARSLAN.html)
+[Dr. Serdar ARSLAN](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorSerdarARSLAN.html)
 
 ***
