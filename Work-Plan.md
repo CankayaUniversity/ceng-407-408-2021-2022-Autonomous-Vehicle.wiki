@@ -1,1 +1,1 @@
-[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/Work_Plan_v0.1.pdf)
+[CENG407 Link to Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/Work_Plan_v0.1.pdf)
