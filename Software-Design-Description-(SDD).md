@@ -141,3 +141,16 @@ change to the one the following screens.
 This interface is the main interface of our mobile application. It includes UC-01 Control Vehicle and UC-11 Detect Objects use cases. To be able access this page, “Spy Mode” should be selected in home page. Commanders and soldiers can control the vehicle from here and observe the stream that is coming from vehicle’s camera. In the screen there are 7 buttons and two menu bars in total. The left-side menu bar is responsible for changing screens to display other features of the application. From right-side menu bar user can exit from the application, and reach general information related the application. By pressing “LED” button, user can open the led light of ESP32 camera which provides light. This feature can be used for night operations or surveillances.
 By pressing “STREAM” button, user will observe the real time video which is coming from the ESP32 camera. Therefore, user can watch the environment of Kaşif UGV. When user presses “DETECT OBJECT” button, our vehicle starts to detect objects around it. User will be able to observe that is detected at that moment. Sample visual is given in above figure.
 ***
+
+**<h2>Thread Captured in Spy Mode </h2>**
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Guardian_mode_FINALL.png" > 
+<br>
+
+</div>
+
+***
+***
+This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use cases. To be able access this page, “Spy Mode” should be selected in home page. When the camera detects suspicious objects or threads, commander must receive a warning. In above figure, a warning can be observed. It indicates which and when the suspicious object is detected. There is also a “OK” button which will be used to check if commander received the message. If “OK” button is not clicked, in the Reports page, it will be seen as unchecked. Therefore, to get commanders’ and soldiers’ attention, warning box is colored as red.
+***
