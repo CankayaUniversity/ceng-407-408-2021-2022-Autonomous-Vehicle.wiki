@@ -141,11 +141,24 @@ By pressing “STREAM” button, user will observe the real time video which is 
 **<h2>Thread Captured in Spy Mode </h2>**
 ***
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Guardian_mode_FINALL.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/SPY-MODE-OK.png" > 
 <br>
 
 </div>
 
 
 This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use cases. To be able access this page, “Spy Mode” should be selected in home page. When the camera detects suspicious objects or threads, commander must receive a warning. In above figure, a warning can be observed. It indicates which and when the suspicious object is detected. There is also a “OK” button which will be used to check if commander received the message. If “OK” button is not clicked, in the Reports page, it will be seen as unchecked. Therefore, to get commanders’ and soldiers’ attention, warning box is colored as red.
+***
+
+**<h2>Guardian Mode Screen </h2>**
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Guardian_mode_FINALL.png" > 
+<br>
+
+</div>
+
+
+This interface includes UC-09 Perform Self-Driving use case. To be able to enter this screen, Guardian&Autonomous mode must be selected from the home page. Therefore, once
+above screen open, our vehicle will start to move itself. As it can be seen from above figure, there are no direction arrows anymore. There are only “STREAM”, “DETECT OBJECT” and “LED” buttons to control ESP32 camera. In here, there will be a warning pop-up as well. The reports will be written into Reports page as checked or unchecked. In short, by using this page, without human invervention, we can observe objects in facility’s environment and receive a warning when there a thread is detected.
 ***
