@@ -101,3 +101,22 @@ In this software design document, we aimed to provide a comprehensive design des
 ***
 Today, technology is advancing very quickly. One of the technologies of our age is autonomous vehicles that can make decisions on their own, supported by artificial intelligence. The usage areas of autonomous vehicles have started to increase day by day because they provide excellent convenience to our lives. Most importantly, when used in military areas, it reduces the loss of life to 0 and provides the security of the area it is located 24/7. As a group that closely follows technological developments, we determined that the future is in this field and decided to develop autonomous vehicles. We aware of the fact that we will be competent engineer candidates experienced in this field when we receive the final product, and we continue our work and move forward with the goal of doing the best. The contribution we will make to our country and ourselves is our greatest source of motivation.
 ***
+
+
+**<h2>User Interface Design</h2>**
+
+***
+In this section, we will state our designs for possible use cases and explain what features are
+included for each UI screen.
+***
+
+**<h2>Home Page</h2>**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/home-page.png" > 
+<br>
+
+</div>
+
+***
