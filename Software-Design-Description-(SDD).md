@@ -59,3 +59,45 @@ In the future process of our development, these techniques can be changed based 
 
 ***
 IThis Software Design Document provides a description of the technical design for Kaşif UGV (Unmanned Ground Vehicle). The main purpose of this document is to explain the technical vision of how requirements in SRS document will be fulfilled. Additionally, it will provide an overview of the system’s design arhitecture. This document explains what is to be built and how can we built the system. Therefore, document contains all the interfaces, diagrams and interactions that we used during the development process of the project.
+***
+
+**<h2>Scope of the Project</h2>**
+
+***
+This project is aimed to design a fully autonomous vehicle and to develop it in order to protect the security of life of law enforcement officers and soldiers from external dangers. Our project has both software and hardware. It is aimed to produce a final product containing hardware and software by making simulations in appropriate environments. It needs to be equipped with a powerful processor and a good camera to detect hazards.
+
+Our project has the following features:
+
+* 	Object detection and tagging
+* 	Notify the host when a malicious object is detected
+* 	Ability to work with 24/7 patrol method
+* 	Fully autonomous
+* 	Ability to work synchronously with the main system
+* 	Emergency response
+
+
+In order to be successful in the project, the software and hardware parts must work in sync with each other. The final product needs to be tested in a real environment after the simulation phase.
+***
+
+**<h2>Glossary (Definitions, Acronyms, and Abbreviations)</h2>**
+
+***
+
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/glossary_updated.jpeg" > 
+<br>
+
+</div>
+
+***
+
+**<h2>Overview of This Document</h2>**
+
+***
+In this software design document, we aimed to provide a comprehensive design description of Kaşif UGV. Therefore, we stated design statements of our system.  In 1. Introduction section, we provide a summarized explanation regarding our system and shared the basic features of our system. We categorized 1. Introduction section as 1.1. Purpose of This Document, 1.2. Scope of the Project, 1.3. Glossary, and 1.5. Motivation subsections. In 1.1. Purpose of This Document section, we stated what this document aims to explain. In 1.2. Scope of the Project, we stated what must be achieved to create our system, and shared features of our system. In 1.3. Glossary, we provide a definition of all special terms that we used in this report. In 1.5. Motivation section, we shared why we implement such system, and reason behind our methodologies. Afterwards, in 2. System Design section, we shared comprehensive design architecture of our system. It includes subsections which are 2.1. Architectural Design, 2.2 Decomposition Description, 2.3. User Interface Design and 2.4. Hardware Design. In 2.1. Architectural Design, we stated different diagrams of our system and explain what is the context of the design idea behind the system. In 2.2. Decomposition Description explains general structure of our system. We provided a hierarchy between among the modules, and the structure. In 2.3. User Interface Design section, we stated designs for our mobile application of the project. These designs are given as figures with brief explanations. We stated which features can be controlled from the application and stated how the GUI will be designed. In 2.4. Hardware Design, we shared the design arhitecture between hardware components, and state how we actually assemble the system. In 3. Requirement Matrix section, we provided a table format which indicates the connection between components and requirements which are stated in SRS document. For that purpose, we generated a link between system components and requirements by explaining which requirement is satisfied by which component. We checked each requirement is attached to the necessary component. Therefore, this document will serve as a guideline for soldiers, technician, commander and development team for understanding the general design arhitecture of Kaşif UGV.
+***
+
+**<h2>Motivation</h2>**
+
+***
+Today, technology is advancing very quickly. One of the technologies of our age is autonomous vehicles that can make decisions on their own, supported by artificial intelligence. The usage areas of autonomous vehicles have started to increase day by day because they provide excellent convenience to our lives. Most importantly, when used in military areas, it reduces the loss of life to 0 and provides the security of the area it is located 24/7. As a group that closely follows technological developments, we determined that the future is in this field and decided to develop autonomous vehicles. We aware of the fact that we will be competent engineer candidates experienced in this field when we receive the final product, and we continue our work and move forward with the goal of doing the best. The contribution we will make to our country and ourselves is our greatest source of motivation.
+***
