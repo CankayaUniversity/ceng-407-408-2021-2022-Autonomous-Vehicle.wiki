@@ -17,34 +17,34 @@ Cankaya University, Dec 30, 2021
 
 ***
 
-* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#-introduction-">Introduction</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#purpose-of-this-document">Purpose of This Document</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#intended-audience-and-reading-suggestions">Scope of the Project</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#scope-of-the-project">Glossary (Definitions, Acronyms, and Abbreviations)</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#glossary-definitions-acronyms-and-abbreviations">Overview of This Document</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#references">Motivation</a>
-* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#overview-of-document">System Design</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#-overall-description-">Architectural Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#product-perspective">Problem Description</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#product-functions">Technologies Used</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Data Flow Diagram</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Activity Diagram</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Class Diagram</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Sequence Diagram</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">User Interface Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Home Page</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#user-classes-and-characteristics">Spy Mode Screen</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#operating-environment">Thread Captured in Spy Mode</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#constraints">Guardian Mode Screen</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#dependencies-and-assumptions">Display Reports</a>
-  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#-requirement-specification-">Hardware Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#interface-requirements">ESP32 Camera – FTDI Module Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#interface-requirements">Motors – L298N Motor Driver - Arduino Uno Board Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#interface-requirements">HC05 Bluetooth – Arduino Uno Board Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#interface-requirements">HC-SR04 Sensor – Arduino Uno Board Design</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#interface-requirements">Power Supply Design</a>
-* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#detailed-description-of-functional-requirements">Requirements Matrix</a>
-* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)#-references-">References</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#-introduction-">Introduction</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#purpose-of-this-document">Purpose of This Document</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#scope-of-the-project">Scope of the Project</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#glossary-definitions-acronyms-and-abbreviations">Glossary (Definitions, Acronyms, and Abbreviations)</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#overview-of-this-document">Overview of This Document</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#motivation">Motivation</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#system-design">System Design</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#architectural-design">Architectural Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#problem-description">Problem Description</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#technologies-used">Technologies Used</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#data-flow-diagram">Data Flow Diagram</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#activity-diagram">Activity Diagram</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#class-diagram">Class Diagram</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#sequence-diagram">Sequence Diagram</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#user-interface-design">User Interface Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#home-page">Home Page</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#spy-mode-screen-">Spy Mode Screen</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#thread-captured-in-spy-mode-">Thread Captured in Spy Mode</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#guardian-mode-screen-">Guardian Mode Screen</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#display-reports">Display Reports</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#hardware-design">Hardware Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#esp32-camera--ftdi-module-design">ESP32 Camera – FTDI Module Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#motors--l298n-motor-driver---arduino-uno-board-design">Motors – L298N Motor Driver - Arduino Uno Board Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#hc05-bluetooth--arduino-uno-board-design">HC05 Bluetooth – Arduino Uno Board Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#hc-sr04-sensor--arduino-uno-board-design">HC-SR04 Sensor – Arduino Uno Board Design</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#power-supply-design">Power Supply Design</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#requirements-matrix">Requirements Matrix</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#references">References</a>
 
 ***
 
