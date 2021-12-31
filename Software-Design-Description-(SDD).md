@@ -219,7 +219,7 @@ Figure 6: Home Page Screen
 
 </div>
 
-
+<br>
 To be able to operate any feature of our project, user must need to choose which mode will Kaşif operate. Therefore, in home page, we prompt user to choose a mode which can be guardian&autonomous or spy&manual. When one of these options is selected, screen will
 change to the one the following screens.
 
@@ -235,7 +235,7 @@ Figure 7: Spy Mode Screen
 
 </div>
 
-
+<br>
 This interface is the main interface of our mobile application. It includes UC-01 Control Vehicle and UC-11 Detect Objects use cases. To be able access this page, “Spy Mode” should be selected in home page. Commanders and soldiers can control the vehicle from here and observe the stream that is coming from vehicle’s camera. In the screen there are 7 buttons and two menu bars in total. The left-side menu bar is responsible for changing screens to display other features of the application. From right-side menu bar user can exit from the application, and reach general information related the application. By pressing “LED” button, user can open the led light of ESP32 camera which provides light. This feature can be used for night operations or surveillances.
 By pressing “STREAM” button, user will observe the real time video which is coming from the ESP32 camera. Therefore, user can watch the environment of Kaşif UGV. When user presses “DETECT OBJECT” button, our vehicle starts to detect objects around it. User will be able to observe that is detected at that moment. Sample visual is given in above figure.
 
@@ -250,7 +250,7 @@ Figure 8: Inform Commander UI
 
 </div>
 
-
+<br>
 This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use cases. To be able access this page, “Spy Mode” should be selected in home page. When the camera detects suspicious objects or threads, commander must receive a warning. In above figure, a warning can be observed. It indicates which and when the suspicious object is detected. There is also a “OK” button which will be used to check if commander received the message. If “OK” button is not clicked, in the Reports page, it will be seen as unchecked. Therefore, to get commanders’ and soldiers’ attention, warning box is colored as red.
 
 ***
@@ -264,7 +264,7 @@ Figure 9: Guardian Mode Screen
 
 </div>
 
-
+<br>
 This interface includes UC-09 Perform Self-Driving use case. To be able to enter this screen, Guardian&Autonomous mode must be selected from the home page. Therefore, once
 above screen open, our vehicle will start to move itself. As it can be seen from above figure, there are no direction arrows anymore. There are only “STREAM”, “DETECT OBJECT” and “LED” buttons to control ESP32 camera. In here, there will be a warning pop-up as well. The reports will be written into Reports page as checked or unchecked. In short, by using this page, without human invervention, we can observe objects in facility’s environment and receive a warning when there a thread is detected.
 
@@ -280,6 +280,7 @@ Figure 10: Reports Screen
 
 </div>
 
+<br>
 This interface is used to display reports received from our vehicle. It includes UC-012 Give Report use case. To be able access this page, “Reports” page should be selected from menu page. In this page, warning messages will be listed with time information. From above figure, it can be observed that there is a checkbox at the near of each message. It refers to the “OK” button that we explained in 2.3.3. Thread Captured in Spy Mode section. If commander or soldier presses OK button when the warning is received, then there will be a checkbox at the near of the message. This feature can be used to understand if any thread is detected when the commander or soldier was not available to see the warning. They can check the list and observe all warnings. After that, by pressing “MARK AS ALL WARNINGS ARE RECEIVED” button, they can check every warning to refer all of them are received.
 
 ***
@@ -298,12 +299,13 @@ Since in our project, we will also generate the physical product of the vehicle,
 
 We stated that we used ESP32 Camera to get real-time data via Wi-Fi with FTDI programmer module. In ESP32 Camera module we have a development board, and OV2640 camera. There is no USB programming board on ESP32 development module, that is why, we used external programmer FTDI. We assembled these two components as it can be seen from below figure[1]. 
 
-
+<br>
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/esp32-ftdi.png" > 
 <br>
 Figure 11: Connections between ESP32 Camera and FTDI module
 </div>
 
+<br>
 As it can be seen from above figure, we supply board with exactly 5V power to use it with maximum performance. All the wire connections are stated in Figure 11. Additionally, there is one crucial step which we must perform during uploading process of our code. After upload is done and serial port is opened, we must press RESET button on ESP32 development board. After that, we opened serial monitor and disconnect GPIO0 from ground since code is already uploaded. After implementing these steps, our camera is ready to be find from external devices via Bluetooth and recording videos.
 
 ***
@@ -314,11 +316,13 @@ As it can be seen from above figure, we supply board with exactly 5V power to us
 
 For each wheel, we used a DC motor. Therefore, there are 4 DC motors in our circuit. In below figure, only half of the connections to provide better understanding of connections.[2] On L298N motor driver, we plugged pins to set wheels’ speed and direction of motors. By using the direction control pins, we can control motor spins either forward or backward. 
 
+<br>
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/YARIM%20MOTORLAR.png" > 
 <br>
 Figure 12: Connections between Motor, motor driver and Arduino
 </div>
 
+<br>
 ***
 
 **<h3>HC05 Bluetooth – Arduino Uno Board Design</h3>**
@@ -326,6 +330,7 @@ Figure 12: Connections between Motor, motor driver and Arduino
 ***
 
 To able to operate wheels from remote control, we used HC05 Bluetooth module which ıs connected to our Android smartphone. Using this module, we can control our vehicle manually via our smartphone using our application. HC05 will be blinking when it is in configuration mode. To connect HC05 with Android smartphone, Bluetooth settings must be switched to ON. Once the connection is satisfied, it stops blinking. The circuit that we performed is given at below figure[3]. 
+<br>
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc05-arduino.png" > 
 <br>
@@ -340,18 +345,22 @@ Figure 13: Connections between Arduino and HC05
 
 Since our vehicle must be operated in autonomous mode as well, we used HC-SR04 sensor which measures distance. It emits an ultrasound at 40kHz to detect obstacles around it. Therefore, it calculates distance based on speed of sound[4]. To make HC-SR04 sensor work properly, we assemble the circuit as follows:
 
+<br>
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04-arduino.png" > 
 <br>
 Figure 14: Connections between Arduino and HC-SR04
 </div>
 
+<br>
 In below figure, how can distance be calculated using HC-SR04 is explained. 
+<br>
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04_distancecalculation.png" > 
 <br>
 Figure 15: Distance Calculation using HC-SR04
 </div>
 
+<br>
 Since sound wave needs to travel forward and bounce backward, we divided speed by two when calculating the time.
 
 ***
