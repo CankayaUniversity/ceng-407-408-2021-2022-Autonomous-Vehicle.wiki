@@ -183,7 +183,7 @@ Figure 3: Activity Diagram
 ***
 In figure 4, class diagram is stated.
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/guncel_classdiagram.jpeg" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/SON_CLASS_DIAGRAM.jpeg" > 
 <br>
 Figure 4: Class Diagram
 </div>
