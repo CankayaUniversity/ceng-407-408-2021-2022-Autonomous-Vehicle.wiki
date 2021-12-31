@@ -333,7 +333,7 @@ Figure 12: Connections between Motor, motor driver and Arduino
 To able to operate wheels from remote control, we used HC05 Bluetooth module which ıs connected to our Android smartphone. Using this module, we can control our vehicle manually via our smartphone using our application. HC05 will be blinking when it is in configuration mode. To connect HC05 with Android smartphone, Bluetooth settings must be switched to ON. Once the connection is satisfied, it stops blinking. The circuit that we performed is given at below figure[3]. 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc05-arduino.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc05-arduino_kucuk.png" > 
 <br>
 Figure 13: Connections between Arduino and HC05
 </div>
