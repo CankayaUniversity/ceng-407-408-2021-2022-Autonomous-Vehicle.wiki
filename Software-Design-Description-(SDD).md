@@ -171,7 +171,7 @@ Figure 2: Data Flow Diagram
 ***
 In figure 3, activity diagram is stated.
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/activity_diagram.jpeg" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/guncel_activity.jpeg" > 
 <br>
 Figure 3: Activity Diagram
 </div>
@@ -183,7 +183,7 @@ Figure 3: Activity Diagram
 ***
 In figure 4, class diagram is stated.
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/class_diagram.jpeg" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/guncel_classdiagram.jpeg" > 
 <br>
 Figure 4: Class Diagram
 </div>
