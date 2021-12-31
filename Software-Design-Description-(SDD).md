@@ -347,7 +347,7 @@ Figure 13: Connections between Arduino and HC05
 Since our vehicle must be operated in autonomous mode as well, we used HC-SR04 sensor which measures distance. It emits an ultrasound at 40kHz to detect obstacles around it. Therefore, it calculates distance based on speed of sound[4]. To make HC-SR04 sensor work properly, we assemble the circuit as follows:
 
 <br>
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04-arduino.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04-arduino_kucuk.png" > 
 <br>
 Figure 14: Connections between Arduino and HC-SR04
 </div>
