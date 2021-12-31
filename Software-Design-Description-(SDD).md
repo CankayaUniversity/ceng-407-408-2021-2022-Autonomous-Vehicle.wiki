@@ -323,6 +323,7 @@ Figure 12: Connections between Motor, motor driver and Arduino
 </div>
 
 <br>
+
 ***
 
 **<h3>HC05 Bluetooth – Arduino Uno Board Design</h3>**
