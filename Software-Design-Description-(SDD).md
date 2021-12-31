@@ -115,7 +115,7 @@ In this section, we described the problem description, technologies used and dif
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/architectural_design.png" > 
 <br>
-_Figure 1: System’s general tasks_
+Figure 1: System’s general tasks
 </div>
 
 ***
@@ -161,7 +161,7 @@ In figure 2, data flow diagram is stated.
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/DFD.png" > 
 <br>
-_Figure 2: Data Flow Diagram_
+Figure 2: Data Flow Diagram
 </div>
 
 ***
@@ -173,7 +173,7 @@ In figure 3, activity diagram is stated.
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/activity_diagram.jpeg" > 
 <br>
-_Figure 3: Activity Diagram_
+Figure 3: Activity Diagram
 </div>
 
 ***
@@ -185,7 +185,7 @@ In figure 4, class diagram is stated.
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/class_diagram.jpeg" > 
 <br>
-_Figure 4: Class Diagram_
+Figure 4: Class Diagram
 </div>
 
 ***
@@ -197,7 +197,7 @@ In figure 5, sequence diagram is stated.
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/sequency_diagram.jpeg" > 
 <br>
-_Figure 5: Sequence Diagram_
+Figure 5: Sequence Diagram
 </div>
 
 ***
@@ -209,12 +209,13 @@ In this section, we will state our designs for possible use cases and explain wh
 included for each UI screen.
 ***
 
-**<h2>Home Page</h2>**
+**<h3>Home Page</h3>**
 
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/home-page.png" > 
 <br>
+Figure 6: Home Page Screen
 
 </div>
 
@@ -224,12 +225,13 @@ change to the one the following screens.
 
 ***
 
-**<h2>Spy Mode Screen </h2>**
+**<h3>Spy Mode Screen </h3>**
 
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/UI-1.png" > 
 <br>
+Figure 7: Spy Mode Screen
 
 </div>
 
@@ -239,11 +241,12 @@ By pressing “STREAM” button, user will observe the real time video which is 
 
 ***
 
-**<h2>Thread Captured in Spy Mode </h2>**
+**<h3>Thread Captured in Spy Mode </h3>**
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/SPY-MODE-OK.png" > 
 <br>
+Figure 8: Inform Commander UI
 
 </div>
 
@@ -252,11 +255,12 @@ This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use 
 
 ***
 
-**<h2>Guardian Mode Screen </h2>**
+**<h3>Guardian Mode Screen </h3>**
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Guardian_mode_FINALL.png" > 
 <br>
+Figure 9: Guardian Mode Screen
 
 </div>
 
@@ -266,12 +270,13 @@ above screen open, our vehicle will start to move itself. As it can be seen from
 
 ***
 
-**<h2>Display Reports</h2>**
+**<h3>Display Reports</h3>**
 
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Reports.png" > 
 <br>
+Figure 10: Reports Screen
 
 </div>
 
@@ -296,7 +301,7 @@ We stated that we used ESP32 Camera to get real-time data via Wi-Fi with FTDI pr
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/esp32-ftdi.png" > 
 <br>
-_Figure 11: Connections between ESP32 Camera and FTDI module_
+Figure 11: Connections between ESP32 Camera and FTDI module
 </div>
 
 As it can be seen from above figure, we supply board with exactly 5V power to use it with maximum performance. All the wire connections are stated in Figure 11. Additionally, there is one crucial step which we must perform during uploading process of our code. After upload is done and serial port is opened, we must press RESET button on ESP32 development board. After that, we opened serial monitor and disconnect GPIO0 from ground since code is already uploaded. After implementing these steps, our camera is ready to be find from external devices via Bluetooth and recording videos.
@@ -311,7 +316,7 @@ For each wheel, we used a DC motor. Therefore, there are 4 DC motors in our circ
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/YARIM%20MOTORLAR.png" > 
 <br>
-_Figure 12: Connections between Motor, motor driver and Arduino_
+Figure 12: Connections between Motor, motor driver and Arduino
 </div>
 
 ***
@@ -324,7 +329,7 @@ To able to operate wheels from remote control, we used HC05 Bluetooth module whi
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc05-arduino.png" > 
 <br>
-_Figure 13: Connections between Arduino and HC05_
+Figure 13: Connections between Arduino and HC05
 </div>
 
 ***
@@ -337,14 +342,14 @@ Since our vehicle must be operated in autonomous mode as well, we used HC-SR04 s
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04-arduino.png" > 
 <br>
-_Figure 14: Connections between Arduino and HC-SR04_
+Figure 14: Connections between Arduino and HC-SR04
 </div>
 
 In below figure, how can distance be calculated using HC-SR04 is explained. 
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/hc-sr04_distancecalculation.png" > 
 <br>
-_Figure 15: Distance Calculation using HC-SR04_
+Figure 15: Distance Calculation using HC-SR04
 </div>
 
 Since sound wave needs to travel forward and bounce backward, we divided speed by two when calculating the time.
@@ -358,19 +363,33 @@ Since sound wave needs to travel forward and bounce backward, we divided speed b
 In this section, power requirements of crucial hardware components are given.
 
 **HC-SR04 Ultrasonic Sensor:**
+<br>
 •	Voltage: 5V
+<br>
 •	Current: 15mA
+<br>
 **L298N Motor Driver:**
+<br>
 •	Voltage: 5-35V
+<br>
 •	Current: 0-36mA
+<br>
 **ESP32 Camera Module:**
+<br>
 •	Voltage: 5V
+<br>
 •	Current: 2A
+<br>
 **DC Motor:**
+<br>
 •	Voltage: 3-12V
+<br>
 •	Current: 95mA
+<br>
 **HC-05 Bluetooth Module:**
+<br>
 •	Voltage: 1.8-3.6V
+<br>
 •	Current: 50mA
 
 ***
@@ -382,7 +401,7 @@ In this section, power requirements of crucial hardware components are given.
 In Figure 16, requirement matrix of our system is stated.
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Requirement_Matrix.png" > 
 <br>
-_Figure 16: Requirement Matrix_
+Figure 16: Requirement Matrix
 </div>
 
 ***
