@@ -213,7 +213,7 @@ included for each UI screen.
 
 ***
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/home-page.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/home-page-kucuk.png" > 
 <br>
 Figure 6: Home Page Screen
 
