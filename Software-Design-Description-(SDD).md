@@ -317,7 +317,7 @@ As it can be seen from above figure, we supply board with exactly 5V power to us
 For each wheel, we used a DC motor. Therefore, there are 4 DC motors in our circuit. In below figure, only half of the connections to provide better understanding of connections.[2] On L298N motor driver, we plugged pins to set wheels’ speed and direction of motors. By using the direction control pins, we can control motor spins either forward or backward. 
 
 <br>
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/powersupply.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/powersupply_kucuk.png" > 
 <br>
 Figure 12: Connections between Motor, motor driver and Arduino
 </div>
