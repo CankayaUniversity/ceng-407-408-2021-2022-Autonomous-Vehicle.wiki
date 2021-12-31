@@ -274,7 +274,7 @@ above screen open, our vehicle will start to move itself. As it can be seen from
 
 ***
 
-<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Reports.png" > 
+<div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/Reports_kucuk.png" > 
 <br>
 Figure 10: Reports Screen
 
