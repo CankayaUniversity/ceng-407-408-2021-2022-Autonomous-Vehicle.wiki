@@ -16,6 +16,7 @@ You can read all the documentation and follow the preparation process of our pro
 * [Project Web Page](https://cengugv.wixsite.com/cengugv)
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD))
 * [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/CENG407_Report.pdf)
+* [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/CENG407_Autonomous_Vehicle_Presentation.pdf)
 
 ***
 ## Team Members
