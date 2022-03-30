@@ -34,7 +34,7 @@ Cankaya University, Dec 30, 2021
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#user-interface-design">User Interface Design</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#home-page">Home Page</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#spy-mode-screen-">Spy Mode Screen</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#thread-captured-in-spy-mode-">Threat Captured in Spy Mode</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#threat-captured-in-spy-mode-">Threat Captured in Spy Mode</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#guardian-mode-screen-">Guardian Mode Screen</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#display-reports">Display Reports</a>
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#hardware-design">Hardware Design</a>
