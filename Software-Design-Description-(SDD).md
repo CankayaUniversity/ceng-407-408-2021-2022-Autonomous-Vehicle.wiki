@@ -34,7 +34,7 @@ Cankaya University, Dec 30, 2021
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#user-interface-design">User Interface Design</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#home-page">Home Page</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#spy-mode-screen-">Spy Mode Screen</a>
-    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#thread-captured-in-spy-mode-">Thread Captured in Spy Mode</a>
+    * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#thread-captured-in-spy-mode-">Threat Captured in Spy Mode</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#guardian-mode-screen-">Guardian Mode Screen</a>
     * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#display-reports">Display Reports</a>
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)#hardware-design">Hardware Design</a>
@@ -241,7 +241,7 @@ By pressing “STREAM” button, user will observe the real time video which is 
 
 ***
 
-**<h3>Thread Captured in Spy Mode </h3>**
+**<h3>Threat Captured in Spy Mode </h3>**
 ***
 
 <div align ="center" ><img src="https://github.com/eylulceng/SDD-RESIMLER/blob/main/SPY-MODE-OK.png" > 
@@ -251,7 +251,7 @@ Figure 8: Inform Commander UI
 </div>
 
 <br>
-This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use cases. To be able access this page, “Spy Mode” should be selected in home page. When the camera detects suspicious objects or threads, commander must receive a warning. In above figure, a warning can be observed. It indicates which and when the suspicious object is detected. There is also a “OK” button which will be used to check if commander received the message. If “OK” button is not clicked, in the Reports page, it will be seen as unchecked. Therefore, to get commanders’ and soldiers’ attention, warning box is colored as red.
+This interface mainly includes UC-02 Inform Commander, UC-10 Drive manually use cases. To be able access this page, “Spy Mode” should be selected in home page. When the camera detects suspicious objects or threats, commander must receive a warning. In above figure, a warning can be observed. It indicates which and when the suspicious object is detected. There is also a “OK” button which will be used to check if commander received the message. If “OK” button is not clicked, in the Reports page, it will be seen as unchecked. Therefore, to get commanders’ and soldiers’ attention, warning box is colored as red.
 
 ***
 
@@ -266,7 +266,7 @@ Figure 9: Guardian Mode Screen
 
 <br>
 This interface includes UC-09 Perform Self-Driving use case. To be able to enter this screen, Guardian&Autonomous mode must be selected from the home page. Therefore, once
-above screen open, our vehicle will start to move itself. As it can be seen from above figure, there are no direction arrows anymore. There are only “STREAM”, “DETECT OBJECT” and “LED” buttons to control ESP32 camera. In here, there will be a warning pop-up as well. The reports will be written into Reports page as checked or unchecked. In short, by using this page, without human invervention, we can observe objects in facility’s environment and receive a warning when there a thread is detected.
+above screen open, our vehicle will start to move itself. As it can be seen from above figure, there are no direction arrows anymore. There are only “STREAM”, “DETECT OBJECT” and “LED” buttons to control ESP32 camera. In here, there will be a warning pop-up as well. The reports will be written into Reports page as checked or unchecked. In short, by using this page, without human invervention, we can observe objects in facility’s environment and receive a warning when there a threat is detected.
 
 ***
 
@@ -281,7 +281,7 @@ Figure 10: Reports Screen
 </div>
 
 <br>
-This interface is used to display reports received from our vehicle. It includes UC-012 Give Report use case. To be able access this page, “Reports” page should be selected from menu page. In this page, warning messages will be listed with time information. From above figure, it can be observed that there is a checkbox at the near of each message. It refers to the “OK” button that we explained in 2.3.3. Thread Captured in Spy Mode section. If commander or soldier presses OK button when the warning is received, then there will be a checkbox at the near of the message. This feature can be used to understand if any thread is detected when the commander or soldier was not available to see the warning. They can check the list and observe all warnings. After that, by pressing “MARK AS ALL WARNINGS ARE RECEIVED” button, they can check every warning to refer all of them are received.
+This interface is used to display reports received from our vehicle. It includes UC-012 Give Report use case. To be able access this page, “Reports” page should be selected from menu page. In this page, warning messages will be listed with time information. From above figure, it can be observed that there is a checkbox at the near of each message. It refers to the “OK” button that we explained in 2.3.3. Threat Captured in Spy Mode section. If commander or soldier presses OK button when the warning is received, then there will be a checkbox at the near of the message. This feature can be used to understand if any threat is detected when the commander or soldier was not available to see the warning. They can check the list and observe all warnings. After that, by pressing “MARK AS ALL WARNINGS ARE RECEIVED” button, they can check every warning to refer all of them are received.
 
 ***
 
