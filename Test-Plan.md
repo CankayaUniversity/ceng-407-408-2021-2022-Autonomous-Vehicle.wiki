@@ -217,9 +217,11 @@ To be able to get success on this project, our vehicle should move properly with
 ***
 
 [1] 	CENG408_Group7_SRS,  March 25, 2022. Available:
+<br>
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)
 
 [2] 	CENG408_Group7_SDD,  March 25, 2022. Available:
+<br>
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)
 
 
