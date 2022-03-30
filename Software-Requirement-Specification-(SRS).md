@@ -76,10 +76,10 @@ This document is Software Requirement Specification report, which is intended fo
 **<h2>Scope of the Project</h2>**
 
 ***
-In our project, it is aimed to develop national unmanned ground vehicle which acts as a spy or guardian of a field. Therefore, our project will not be only self-driving car, it will also be able to detect objects which can be threads, enemies, suspicious objects, or events. As soon as vehicle detects suspicious event, it will warn commanders via its application. As a warning method, vehicle will inform commander with time and distance data as well. In this way, upcoming attacks can be prevented.  Also, our vehicle is going to be operated in either manual or autonomous mode. Therefore, commanders can easily direct it to battlefield or critical facility for observation without risking any human being’s life. Since it can be used via remote control, one of its usage purposes is spying the enemy field. To handle these implementations, we will combine multiple engineering disciplines. Since our car should be moving both autonomous and manual, we will get to know which board or sensor to use. At this part of development process, hardware tools are used frequently. For object detection and self-driving part, we will use Machine Learning and Artificial Intelligence concepts to implement detecting and self-driving algorithms. In both part of our project, we will be using a combination of hardware and software.   
+In our project, it is aimed to develop national unmanned ground vehicle which acts as a spy or guardian of a field. Therefore, our project will not be only self-driving car, it will also be able to detect objects which can be threats, enemies, suspicious objects, or events. As soon as vehicle detects suspicious event, it will warn commanders via its application. As a warning method, vehicle will inform commander with time and distance data as well. In this way, upcoming attacks can be prevented.  Also, our vehicle is going to be operated in either manual or autonomous mode. Therefore, commanders can easily direct it to battlefield or critical facility for observation without risking any human being’s life. Since it can be used via remote control, one of its usage purposes is spying the enemy field. To handle these implementations, we will combine multiple engineering disciplines. Since our car should be moving both autonomous and manual, we will get to know which board or sensor to use. At this part of development process, hardware tools are used frequently. For object detection and self-driving part, we will use Machine Learning and Artificial Intelligence concepts to implement detecting and self-driving algorithms. In both part of our project, we will be using a combination of hardware and software.   
 Our system will include:
 <br>
-•	Object Detection for upcoming threads
+•	Object Detection for upcoming threats
 <br>
 •	Object Detection for spying 
 <br>
@@ -334,7 +334,7 @@ In this section, we listed what are the dependencies and assumptions our system 
 **User Interfaces**
 
 ***
-User interface of our application and system will be in English. Additionally, it will be understandable and easy to use. In the application, we will state a part which is separated for real time sent video. Also, both manual and self-driving tasks can be operated via our application. For manual driving, there will be arrows which represents movement directions of UGV. When a thread or enemy is detected, commander will be informed with a warning message that is displayed on application. In conclusion, user will be capable of operating vehicle and observe the outputs that is received from UGV.
+User interface of our application and system will be in English. Additionally, it will be understandable and easy to use. In the application, we will state a part which is separated for real time sent video. Also, both manual and self-driving tasks can be operated via our application. For manual driving, there will be arrows which represents movement directions of UGV. When a threat or enemy is detected, commander will be informed with a warning message that is displayed on application. In conclusion, user will be capable of operating vehicle and observe the outputs that is received from UGV.
 
 ***
 
