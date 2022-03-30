@@ -1,0 +1,475 @@
+> > 
+***
+# Test Plan
+<table align="center">
+<td align="center">
+<h3>
+<b>
+Ali BOZDOĞAN, Aleyna DEDE, Eylül ERDOĞAN 
+<br>
+Department of Computer Engineering, 
+Çankaya University, March 30, 2022
+</b>
+</h3>
+</td>
+</table>
+
+***
+
+* <a href="">Introduction</a>
+  * <a href="">Version Control</a>
+  * <a href="">Overview</a>
+  * <a href="">Scope</a>
+  * <a href="">Terminology</a>
+* <a href="">FEATURES TO BE TESTED</a>
+  * <a href="">Detecting Objects</a>
+  * <a href="">Autonomous Driving</a>
+  * <a href="">Manual Driving</a>
+  * <a href="">Warning Users</a>
+* <a href="">FEATURES NOT TO BE TESTED</a>
+  * <a href="">Performance on different environments</a>
+  * <a href="">Autonomous mode when the path is not regular</a>
+* <a href="">ITEM PASS/FAIL CRITERIA</a>
+  * <a href="">Exit Criteria</a>
+* <a href="">REFERENCES</a>
+* <a href="">TEST DESIGN SPECIFICATIONS</a>
+  * <a href="">Detecting Objects (DO)</a>
+    * <a href="">Subfeatures to be tested</a>
+      * <a href="">ESP-32 Camera and Android Application Connection (DO.CAAC)</a>
+      * <a href="">Clarify Object Identity (DO.COI)</a>
+      * <a href="">Clarify Object Type (DO.COT)</a>
+    * <a href="">Test Cases</a>
+  * <a href="">Autonomous Driving (AD)</a>
+    * <a href="">Subfeatures to be tested</a>
+      * <a href="">Autonomous Mode Choice (AD.AMC)</a>
+      * <a href="">Checking Obstacles (AD.CO)</a>
+      * <a href="">Vehicle Movement (AD.VM)</a>
+    * <a href="">Test Cases</a>
+  * <a href="">Manual Driving (MD)</a>
+    * <a href="">Subfeatures to be tested</a>
+      * <a href="">Manual Mode Choice (MD.MMC)</a>
+      * <a href="">Check Cables and Power (MD.CCP)</a>
+      * <a href="">Bluetooth and Android Application Connection (MD.BAAC)</a>
+    * <a href="">Test Cases</a>
+  * <a href="">Warning Users (WU)</a>
+    * <a href="">Subfeatures to be tested</a>
+      * <a href="">Checking Wi-fi and Bluetooth Connection (WU.CWBC)</a>
+      * <a href="">Detecting Threat (WU.DT)</a>
+      * <a href="">Reporting Message (WU.RM)</a>
+    * <a href="">Test Cases</a>
+* <a href="">Detailed Test Cases</a>
+  * <a href="">DO.CAAC.01</a>
+  * <a href="">DO.CAAC.02</a>
+  * <a href="">DO.CAAC.03</a>
+  * <a href="">DO.CAAC.04</a>
+  * <a href="">DO.COI.01</a>
+  * <a href="">DO.COI.02</a>
+  * <a href="">DO.COT.01</a>
+  * <a href="">AD.AMC.01</a>
+  * <a href="">AD.AMC.02</a>
+  * <a href="">AD.CO.01</a>
+  * <a href="">AD.CO.02</a>
+  * <a href="">AD.CO.03</a>
+  * <a href="">AD.CO.04</a>
+  * <a href="">AD.VM.01</a>
+  * <a href="">AD.VM.02</a>
+  * <a href="">AD.VM.03</a>
+  * <a href="">MD.CCP.01</a>
+  * <a href="">MD.CCP.02</a>
+  * <a href="">MD.BAAC.01</a>
+  * <a href="">MD.BAAC.02</a>
+  * <a href="">MD.MMC.01</a>
+  * <a href="">MD.MMC.02</a>
+  * <a href="">MD.MMC.03</a>
+  * <a href="">WU.CWBC.01</a>
+  * <a href="">WU.DT.01</a>
+  * <a href="">WU.DT.02</a>
+  * <a href="">WU.RM.01</a>
+  * <a href="">WU.RM.02</a>
+  * <a href="">WU.RM.03</a>
+* <a href="">Test Results</a>
+
+**<h1> Introduction </h1>**
+
+***
+
+**<h2>Version Control</h2>**
+
+***
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/Version_control.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+***
+
+**<h2>Overview</h2>**
+
+***
+
+KAŞİF is an unmanned ground vehicle. The use case of the system had been explained in the SRS document. The system will be tested according to these features in different environments.
+
+***
+
+**<h2>Scope</h2>**
+
+***
+
+This document includes the test plan of the use cases, test cases according to the test plan, and test design specifications. Therefore, the following sections will explain how we will implement test cases and what will be the test criteria.
+
+
+***
+
+**<h2>Terminology</h2>**
+
+***
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/Terminology.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+
+**<h1>FEATURES TO BE TESTED</h1>**
+
+***
+In this section, we will explain our test plan and provide general information regarding the features to be tested. Additionally, for each feature, there will be a Test Design Specification given at the end of this document.
+
+***
+
+**<h2>Detecting Objects</h2>**
+
+***
+
+KAŞİF UGV has a camera which can detect objects and send the real time video to our Android application. Therefore, users are capable of observing external threats around that environment.
+
+***
+
+**<h2>Autonomous Driving</h2>**
+
+***
+
+KAŞİF UGV can move without any human interaction. For that purpose, the system uses the outputs that are received from its sensors. In this way, it can act as a guard instead of soldiers. 
+
+***
+
+**<h2>Manual Driving</h2>**
+
+***
+
+KAŞİF UGV can be operated via our Android Application. For that purpose, the system has a Bluetooth module to transmit data. In this way, KAŞİF can be used for surveillance to make a reconnaissance. 
+
+***
+
+**<h2>Warning Users</h2>**
+
+***
+
+KAŞİF UGV can detect harmful objects specifically. When it detects such an object, a warning is sent to the Android Application, and a message is displayed on the screen.
+
+
+**<h1>FEATURES NOT TO BE TESTED</h1>**
+
+***
+
+In this section, we described features which we will not be tested.
+
+***
+
+**<h2>Performance on different environments</h2>**
+
+***
+
+Our hardware components can be used when the environmental factors are regular. Therefore, we will not test KAŞİF UGV under such circumstances.
+
+***
+
+**<h2>Autonomous mode when the path is not regular</h2>**
+
+***
+
+KAŞİF UGV can operate in autonomous mode when the path is separated by obstacles. Because of the sensor’s performance, it cannot operate in any other road autonomously. Therefore, we will not test KAŞİF UGV when the path is not regular.
+
+
+**<h1>ITEM PASS/FAIL CRITERIA</h1>**
+
+***
+
+To be able to get success on this project, our vehicle should move properly without a controller, or move according to the controller’s inputs, detect objects with high accuracy, and warn the user when the detected object is classified as a threat. If any of the features are described in Section 2, we will consider the test as failed.
+
+***
+
+**<h2>Exit Criteria</h2>**
+
+***
+
+•	100% of the test cases are executed
+•	All High and Medium Priority test cases passed
+
+
+**<h1>REFERENCES</h1>**
+
+***
+
+[1] 	CENG408_Group7_SRS,  March 25, 2022. Available:
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Requirement-Specification-(SRS)
+
+[2] 	CENG408_Group7_SDD,  March 25, 2022. Available:
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Software-Design-Description-(SDD)
+
+
+**<h1>TEST DESIGN SPECIFICATIONS</h1>**
+
+***
+
+**<h2>Detecting Objects (DO)</h2>**
+
+***
+
+**<h2>Subfeatures to be tested</h2>**
+
+***
+
+**ESP-32 Camera and Android Application Connection (DO.CAAC)**
+
+***
+
+To be able to display detected objects on the screen, the ESP-32 Camera and Android Application must be connected via Wi-Fi. After the connection is handled, we receive a real time video on the screen. At this step, system is ready for detection procedure.
+
+***
+
+**Clarify Object Identity (DO.COI)**
+
+***
+
+Since we are detecting objects, the identity of each object is crucial because we want to know what the external objects in the environment are. Therefore, we require identity of each object with high accuracy. 
+
+***
+
+**Clarify Object Type (DO.COT)**
+
+***
+
+Once we observe objects and detect their identity, we should know the object type as it is threat or not. For that purpose, we clarify each object’s type based on their safety.
+
+***
+
+**<h2>Test Cases</h2>**
+
+***
+
+In this section, we listed related test cases for feature Detecting Objects (DO).
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.CAAC.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.COI.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.COT01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+***
+
+**<h2>Autonomous Driving (AD)</h2>**
+
+***
+
+**<h2>Subfeatures to be tested</h2>**
+
+***
+
+**Autonomous Mode Choice (AD.AMC)**
+
+***
+
+User should make a choice between autonomous and manual modes. When Autonomous Mode button is pressed vehicle needs to be configured as autonomous automatically.
+
+***
+
+**Checking Obstacles (AD.CO)**
+
+***
+
+KAŞİF UGV has a sensor which is responsible for checking obstacles. This sensor should calculate the distance between vehicle and obstacle and return the relative data.
+
+***
+
+**Vehicle Movement (AD.VM)**
+
+***
+
+KAŞİF UGV should start to move according to the sensor’s data. The distance should be calculated carefully to provide accidents and crashes. According to that information, vehicle should move from its current position.
+
+**<h2>Test Cases</h2>**
+
+***
+
+In this section, we listed related test cases for feature Autonomous Driving (AD).
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.AMC.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.CO.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+***
+
+**<h2>Manual Driving (MD)</h2>**
+
+***
+
+**<h2>Subfeatures to be tested</h2>**
+
+***
+
+**Manual Mode Choice (MD.MMC)**
+
+***
+
+User should make a choice between autonomous and manual modes. When Manual Mode button is pressed vehicle needs to be configured as manual automatically.
+
+***
+
+**Check Cables and Power (MD.CCP)**
+
+***
+
+To be able to drive in manual mode, the Bluetooth sensor must be turned on and Bluetooth module should exist. This relationship should be checked before making this move.
+
+***
+
+**Bluetooth and Android Application Connection (MD.BAAC)**
+
+***
+
+For the vehicle to be driven manually, the Bluetooth and Android application must be connected via Wi-Fi. After connecting, the vehicle will be able to be driven with the motion screen.
+
+
+**<h2>Test Cases</h2>**
+
+***
+
+In this section, we listed related test cases for feature Manual Driving (MD).
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.CCP.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.BAAC.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+***
+
+**<h2>Warning Users (WU)</h2>**
+
+***
+
+**<h2>Subfeatures to be tested</h2>**
+
+***
+
+**Checking Wi-fi and Bluetooth Connection (WU.CWBC)**
+
+***
+
+Detected dangerous objects must be transmitted by KAŞİF UGV. Additionally, detected objects must be able to be displayed on the warning screen. Therefore, ESP-32 Camera and Android app must be connected via Wi-Fi. The autonomous vehicle must be within Bluetooth range for transmitting the warning to the user. In this step, the system is ready for transmission and detection.
+
+***
+
+**Detecting Threat (WU.DT)**
+
+***
+
+The object is detected when dangerous objects or enemies move or are found in the facility. The vehicle warns the user depending on the correct identification of the detected hazardous object and its type.
+
+***
+
+**Reporting Message (WU.RM)**
+
+***
+
+KAŞİF UGV detects all objects while driving. It transmits a report to commander or controller (soldier) when hazardous materials or incidents are detected. This reporting message is displayed on the Android application screen with time and type knowledge.
+
+**<h2>Test Cases</h2>**
+
+***
+
+In this section, we listed related test cases for feature Warning Users (WU).
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.CWBC.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.DT.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
