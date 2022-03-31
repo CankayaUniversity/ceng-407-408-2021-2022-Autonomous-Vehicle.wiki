@@ -680,7 +680,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.03.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.03.YENI.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
