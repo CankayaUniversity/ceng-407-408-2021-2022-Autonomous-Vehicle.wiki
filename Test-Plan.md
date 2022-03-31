@@ -498,7 +498,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.CAAC.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -511,7 +511,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC_03.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.CAAC.03.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -524,7 +524,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC.04.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.CAAC.04.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -537,7 +537,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_COI_01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.COI.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -550,7 +550,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_COI_02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.COI.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -564,7 +564,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.COT.01.YENI.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/DO.COT.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -576,7 +576,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.AMC.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.AMC.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -589,7 +589,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.AMC.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.AMC.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -602,7 +602,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.CO.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.CO.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -615,7 +615,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD_CO_02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.CO.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -628,7 +628,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.CO.03.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.CO.03.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -641,7 +641,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.CO.04.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.CO.04.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -654,7 +654,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.VM.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -667,7 +667,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.VM.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -680,7 +680,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/AD.VM.03.YENI.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/AD.VM.03.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -689,11 +689,11 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 ***
 
-**MD.CPP.01**
+**MD.CCP.01**
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.CCP01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.CCP.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -702,11 +702,11 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 ***
 
-**MD.CPP.02**
+**MD.CCP.02**
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.CCP.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.CCP.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -719,7 +719,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.BAAC.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.BAAC.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -732,7 +732,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.BAAC.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.BAAC.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -745,7 +745,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.MMC.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -758,7 +758,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.MMC.02.YENI.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -771,7 +771,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.03.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/MD.MMC.03.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -784,7 +784,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.CWBC.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.CWBC.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -797,7 +797,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.DT.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.DT.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -810,7 +810,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.DT.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.DT.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -823,7 +823,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.01.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.RM.01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -836,7 +836,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.02.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.RM.02.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
@@ -849,7 +849,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.03.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/yeni_test_pic/blob/main/WU.RM.03.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
