@@ -475,3 +475,21 @@ In this section, we listed related test cases for feature Warning Users (WU).
 <br>
 
 <br>
+
+**<h2>Detailed Test Cades</h2>**
+
+***
+
+**DO.CAAC.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC_1.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+
+
