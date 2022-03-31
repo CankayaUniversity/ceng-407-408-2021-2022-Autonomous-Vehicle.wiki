@@ -476,7 +476,7 @@ In this section, we listed related test cases for feature Warning Users (WU).
 
 <br>
 
-**<h2>Detailed Test Cades</h2>**
+**<h2>Detailed Test Cases</h2>**
 
 ***
 
