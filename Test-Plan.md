@@ -682,3 +682,136 @@ In this section, we listed related test cases for feature Warning Users (WU).
 <br>
 
 <br>
+
+
+**MD.BAAC.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.BAAC.01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+
+**MD.BAAC.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.BAAC.02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+
+**MD.MMC.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**MD.MMC.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**MD.MMC.03**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/MD.MMC.03.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+
+**WU.CWBC.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.CWBC.01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**WU.DT.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.DT.01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**WU.DT.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.DT.02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**WU.RM.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**WU.RM.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**WU.RM.03**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/WU.RM.03.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+
+**<h2>Test Results</h2>**
+
+***
+
+Test implementations are not yet complete.
+
