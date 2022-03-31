@@ -492,4 +492,58 @@ In this section, we listed related test cases for feature Warning Users (WU).
 <br>
 
 
+**DO.CAAC.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC.02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**DO.CAAC.03**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC_03.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**DO.CAAC.04**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_CAAC.04.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**DO.COI.01**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_COI_01.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
+
+**DO.COI.02**
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO_COI_02.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+<br>
 
