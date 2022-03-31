@@ -283,7 +283,7 @@ In this section, we listed related test cases for feature Detecting Objects (DO)
 
 <br>
 
-<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.COT.01.YENI.png" alt="HTML tutorial"> 
+<div align ="center" ><img src="https://github.com/eylulceng/test-dokuman-pics/blob/main/DO.COT01.png" alt="HTML tutorial"> 
 <br>
 </div>
 <br>
