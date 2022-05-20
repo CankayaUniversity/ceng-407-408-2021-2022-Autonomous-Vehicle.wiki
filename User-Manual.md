@@ -16,18 +16,18 @@ Department of Computer Engineering,
 
 ***
 
-* <a href="">Introduction</a>
-  * <a href="">ESP32 Cam</a>
-  * <a href="">Preparation</a>
-* <a href="">Get Started</a>
-  * <a href="">Get Libraries and Packages</a>
-* <a href="">Hardware</a>
-* <a href="">Software</a>
-* <a href="">Upload the Code</a>
-* <a href="">Start the Project</a>
-  * <a href="">Set the Application</a>
-  * <a href="">Set the Vehicle</a>
-  * <a href="">Run the Project</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-introduction-">Introduction</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-esp32-cam-">ESP32 Cam</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-preparation-">Preparation</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-get-started-">Get Started</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-get-libraries-and-packages-">Get Libraries and Packages</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-hardware-">Hardware</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-software-">Software</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-upload-the-code-">Upload the Code</a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-start-the-project-">Start the Project</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-set-the-application-">Set the Application</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-set-the-vehicle-">Set the Vehicle</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual#-run-the-project-">Run the Project</a>
 
 *** 
 
@@ -94,7 +94,9 @@ In Arduino IDE, from File -> Preferences -> Additional Boards Manager URLs, add 
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig1.png" alt="HTML tutorial"> 
 <br>
-Figure 1
+
+_Figure 1_
+
 </div>
 <br>
 
@@ -102,7 +104,9 @@ After the installation of related package, it should be looking as following fig
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig2.png" alt="HTML tutorial"> 
 <br>
-Figure 2
+
+_Figure 2_
+
 </div>
 <br>
 
@@ -119,7 +123,9 @@ After the installation is handled, user should open the Device Manager and obser
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig3.png" alt="HTML tutorial"> 
 <br>
-Figure 3
+
+_Figure 3_
+
 </div>
 <br>
 
@@ -141,7 +147,9 @@ Since our project is an autonomous unmanned land vehicle, it includes a lot of e
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig4.png" alt="HTML tutorial"> 
 <br>
-Figure 4 - HC-SR-04
+
+_Figure 4 - HC-SR-04_
+
 </div>
 <br>
 
@@ -151,7 +159,9 @@ In this section, the necessary Bluetooth module for using our vehicle remotely m
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig5.png" alt="HTML tutorial"> 
 <br>
-Figure 5 - HC-05
+
+_Figure 5 - HC-05_
+
 </div>
 <br>
 
@@ -161,7 +171,9 @@ The connections of the motor driver are shown for our vehicle to move. Thanks to
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig6.png" alt="HTML tutorial"> 
 <br>
-Figure 6 - Motor Driver
+
+_Figure 6 - Motor Driver_
+
 </div>
 <br>
 
@@ -171,7 +183,9 @@ The connection of the tool module we use for the connection of the ESP32 camera 
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig7.png" alt="HTML tutorial"> 
 <br>
-Figure 7 - ESP32 with FTDI
+
+_Figure 7 - ESP32 with FTDI_
+
 </div>
 <br>
 
@@ -187,7 +201,9 @@ Our project includes several programming languages and different programming env
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig8.png" alt="HTML tutorial"> 
 <br>
-Figure 8
+
+_Figure 8_
+
 </div>
 <br>
 
@@ -197,7 +213,9 @@ After that, user should observe following frame and from there, s/he should sele
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig9.png" alt="HTML tutorial"> 
 <br>
-Figure 9
+
+_Figure 9_
+
 </div>
 <br>
 
@@ -207,7 +225,9 @@ Next, user needs to select the build path.
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig10.png" alt="HTML tutorial"> 
 <br>
-Figure 10
+
+_Figure 10_
+
 </div>
 <br>
 
@@ -219,7 +239,9 @@ After Bluetooth configuration is handled and the above figure is observed, the E
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig11.png" alt="HTML tutorial"> 
 <br>
-Figure 11
+
+_Figure 11_
+
 </div>
 <br>
 
@@ -238,7 +260,9 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig12.png" alt="HTML tutorial"> 
 <br>
-Figure 12
+
+_Figure 12_
+
 </div>
 <br>
 
@@ -246,7 +270,9 @@ Figure 12
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig13.png" alt="HTML tutorial"> 
 <br>
-Figure 13
+
+_Figure 13_
+
 </div>
 <br>
 
@@ -254,7 +280,9 @@ Figure 13
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig14.png" alt="HTML tutorial"> 
 <br>
-Figure 14
+
+_Figure 14_
+
 </div>
 <br>
 
@@ -262,7 +290,9 @@ Figure 14
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig15.png" alt="HTML tutorial"> 
 <br>
-Figure 15
+
+_Figure 15_
+
 </div>
 <br>
 
@@ -272,7 +302,9 @@ Figure 15
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig16.png" alt="HTML tutorial"> 
 <br>
-Figure 16
+
+_Figure 16_
+
 </div>
 <br>
 
@@ -283,7 +315,9 @@ Figure 16
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig17.png" alt="HTML tutorial"> 
 <br>
-Figure 17
+
+_Figure 17_
+
 </div>
 <br>
 
@@ -295,7 +329,9 @@ Figure 17
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig18.png" alt="HTML tutorial"> 
 <br>
-Figure 18
+
+_Figure 18_
+
 </div>
 <br>
 
@@ -303,7 +339,9 @@ Figure 18
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig19.png" alt="HTML tutorial"> 
 <br>
-Figure 19
+
+_Figure 19_
+
 </div>
 <br>
 
@@ -313,7 +351,9 @@ Figure 19
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig20.png" alt="HTML tutorial"> 
 <br>
-Figure 20
+
+_Figure 20_
+
 </div>
 <br> 
 
@@ -323,7 +363,9 @@ Figure 20
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig21.png" alt="HTML tutorial"> 
 <br>
-Figure 21
+
+_Figure 21_
+
 </div>
 <br> 
 
@@ -339,7 +381,9 @@ Figure 21
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig22.png" alt="HTML tutorial"> 
 <br>
-Figure 22
+
+_Figure 22_
+
 </div>
 <br> 
 
@@ -351,7 +395,9 @@ Figure 22
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig23.png" alt="HTML tutorial"> 
 <br>
-Figure 23
+
+_Figure 23_
+
 </div>
 <br> 
 
@@ -362,7 +408,9 @@ Figure 23
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig24.png" alt="HTML tutorial"> 
 <br>
-Figure 24
+
+_Figure 24_
+
 </div>
 <br> 
 
@@ -372,7 +420,9 @@ Figure 24
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig25.png" alt="HTML tutorial"> 
 <br>
-Figure 25
+
+_Figure 25_
+
 </div>
 <br> 
 
@@ -392,7 +442,9 @@ When the .apk file is generated, user should install it to android device. In th
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig26.png" alt="HTML tutorial"> 
 <br>
-Figure 26
+
+_Figure 26_
+
 </div>
 <br> 
 
@@ -411,7 +463,9 @@ If the LEDs are not lit, the batteries must be charged.
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig27.png" alt="HTML tutorial"> 
 <br>
-Figure 27
+
+_Figure 27_
+
 </div>
 <br> 
 
@@ -431,7 +485,9 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig28.png" alt="HTML tutorial"> 
 <br>
-Figure 28
+
+_Figure 28_
+
 </div>
 <br> 
 
@@ -441,7 +497,9 @@ Figure 28
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig29.png" alt="HTML tutorial"> 
 <br>
-Figure 29
+
+_Figure 29_
+
 </div>
 <br> 
 
@@ -451,7 +509,9 @@ Figure 29
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig30.png" alt="HTML tutorial"> 
 <br>
-Figure 30
+
+_Figure 30_
+
 </div>
 <br> 
 
@@ -461,7 +521,9 @@ Figure 30
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig31.png" alt="HTML tutorial"> 
 <br>
-Figure 31
+
+_Figure 31_
+
 </div>
 <br> 
 
@@ -471,6 +533,8 @@ Figure 31
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig32.png" alt="HTML tutorial"> 
 <br>
-Figure 32
+
+_Figure 32_
+
 </div>
 <br> 
