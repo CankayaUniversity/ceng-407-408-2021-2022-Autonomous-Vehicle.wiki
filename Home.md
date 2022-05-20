@@ -19,6 +19,7 @@ You can read all the documentation and follow the preparation process of our pro
 * [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/CENG407_Autonomous_Vehicle_Presentation.pdf)
 * [Demo Link of our CENG 407 Project](https://www.youtube.com/watch?v=kkanOoQVD4A)
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan)
+* [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/User-Manual)
 
 ***
 ## Team Members
