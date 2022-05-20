@@ -94,6 +94,7 @@ In Arduino IDE, from File -> Preferences -> Additional Boards Manager URLs, add 
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig1.png" alt="HTML tutorial"> 
 <br>
+Figure 1
 </div>
 <br>
 
@@ -101,6 +102,7 @@ After the installation of related package, it should be looking as following fig
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig2.png" alt="HTML tutorial"> 
 <br>
+Figure 2
 </div>
 <br>
 
@@ -117,6 +119,7 @@ After the installation is handled, user should open the Device Manager and obser
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig3.png" alt="HTML tutorial"> 
 <br>
+Figure 3
 </div>
 <br>
 
@@ -138,6 +141,7 @@ Since our project is an autonomous unmanned land vehicle, it includes a lot of e
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig4.png" alt="HTML tutorial"> 
 <br>
+Figure 4 - HC-SR-04
 </div>
 <br>
 
@@ -147,6 +151,7 @@ In this section, the necessary Bluetooth module for using our vehicle remotely m
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig5.png" alt="HTML tutorial"> 
 <br>
+Figure 5 - HC-05
 </div>
 <br>
 
@@ -156,6 +161,7 @@ The connections of the motor driver are shown for our vehicle to move. Thanks to
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig6.png" alt="HTML tutorial"> 
 <br>
+Figure 6 - Motor Driver
 </div>
 <br>
 
@@ -165,6 +171,7 @@ The connection of the tool module we use for the connection of the ESP32 camera 
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig7.png" alt="HTML tutorial"> 
 <br>
+Figure 7 - ESP32 with FTDI
 </div>
 <br>
 
@@ -180,6 +187,7 @@ Our project includes several programming languages and different programming env
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig8.png" alt="HTML tutorial"> 
 <br>
+Figure 8
 </div>
 <br>
 
@@ -189,6 +197,7 @@ After that, user should observe following frame and from there, s/he should sele
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig9.png" alt="HTML tutorial"> 
 <br>
+Figure 9
 </div>
 <br>
 
@@ -198,6 +207,7 @@ Next, user needs to select the build path.
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig10.png" alt="HTML tutorial"> 
 <br>
+Figure 10
 </div>
 <br>
 
@@ -209,6 +219,7 @@ After Bluetooth configuration is handled and the above figure is observed, the E
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig11.png" alt="HTML tutorial"> 
 <br>
+Figure 11
 </div>
 <br>
 
@@ -227,6 +238,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig12.png" alt="HTML tutorial"> 
 <br>
+Figure 12
 </div>
 <br>
 
@@ -234,6 +246,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig13.png" alt="HTML tutorial"> 
 <br>
+Figure 13
 </div>
 <br>
 
@@ -241,6 +254,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig14.png" alt="HTML tutorial"> 
 <br>
+Figure 14
 </div>
 <br>
 
@@ -248,6 +262,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig15.png" alt="HTML tutorial"> 
 <br>
+Figure 15
 </div>
 <br>
 
@@ -257,6 +272,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig16.png" alt="HTML tutorial"> 
 <br>
+Figure 16
 </div>
 <br>
 
@@ -267,6 +283,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig17.png" alt="HTML tutorial"> 
 <br>
+Figure 17
 </div>
 <br>
 
@@ -278,6 +295,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig18.png" alt="HTML tutorial"> 
 <br>
+Figure 18
 </div>
 <br>
 
@@ -285,6 +303,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig19.png" alt="HTML tutorial"> 
 <br>
+Figure 19
 </div>
 <br>
 
@@ -294,6 +313,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig20.png" alt="HTML tutorial"> 
 <br>
+Figure 20
 </div>
 <br> 
 
@@ -303,6 +323,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig21.png" alt="HTML tutorial"> 
 <br>
+Figure 21
 </div>
 <br> 
 
@@ -318,6 +339,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig22.png" alt="HTML tutorial"> 
 <br>
+Figure 22
 </div>
 <br> 
 
@@ -329,6 +351,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig23.png" alt="HTML tutorial"> 
 <br>
+Figure 23
 </div>
 <br> 
 
@@ -339,6 +362,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig24.png" alt="HTML tutorial"> 
 <br>
+Figure 24
 </div>
 <br> 
 
@@ -348,6 +372,7 @@ File > Preferences
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig25.png" alt="HTML tutorial"> 
 <br>
+Figure 25
 </div>
 <br> 
 
@@ -367,6 +392,7 @@ When the .apk file is generated, user should install it to android device. In th
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig26.png" alt="HTML tutorial"> 
 <br>
+Figure 26
 </div>
 <br> 
 
@@ -385,6 +411,7 @@ If the LEDs are not lit, the batteries must be charged.
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig27.png" alt="HTML tutorial"> 
 <br>
+Figure 27
 </div>
 <br> 
 
@@ -404,6 +431,7 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig28.png" alt="HTML tutorial"> 
 <br>
+Figure 28
 </div>
 <br> 
 
@@ -413,6 +441,7 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig29.png" alt="HTML tutorial"> 
 <br>
+Figure 29
 </div>
 <br> 
 
@@ -422,6 +451,7 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig30.png" alt="HTML tutorial"> 
 <br>
+Figure 30
 </div>
 <br> 
 
@@ -431,6 +461,7 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig31.png" alt="HTML tutorial"> 
 <br>
+Figure 31
 </div>
 <br> 
 
@@ -440,5 +471,6 @@ You can choose which feature to choose by selecting the buttons on the mobile ap
 
 <div align ="center" ><img src="https://github.com/eylulceng/user_manual_pics/blob/main/fig32.png" alt="HTML tutorial"> 
 <br>
+Figure 32
 </div>
 <br> 
