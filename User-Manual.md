@@ -249,9 +249,8 @@ _Figure 11_
 
 **<h1> Upload the Code </h1>**
 
-***
+**<h5> For uploading ESP32: </h5>**
 
-****For uploading ESP32:
 * To be able to upload to ESP32, 4 materials must be provided. These are ESP32, mini usb cable and jumper and FTDI adapter.
 * Install ESP32 in Arduino Ide with following these steps:
 File > Preferences 
@@ -371,7 +370,7 @@ _Figure 21_
 
 * If the real time video is not observed in the application, the above steps should be checked and tried again.
 
-****For uploading Arduino:
+**<h5> For uploading Arduino: </h5>**
 
 * The Arduino program opens.
 * Click on the Tools menu.
