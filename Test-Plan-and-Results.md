@@ -88,7 +88,9 @@ Department of Computer Engineering,
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#detailed-test-cases">WU.RM.02</a>
   * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#detailed-test-cases">WU.RM.03</a>
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#test-results">Test Results</a>
-
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#individual-test-results">Individual Test Results</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#summary-of-test-results">Summary of Test Results</a>
+  * <a href="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/wiki/Test-Plan-and-Results#exit-criteria-1">Exit Criteria</a>
 **<h1> Introduction </h1>**
 
 ***
