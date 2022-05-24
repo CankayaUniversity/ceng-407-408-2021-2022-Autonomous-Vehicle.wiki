@@ -1,6 +1,6 @@
 > > 
 ***
-# Test Plan
+# Test Plan and Results
 <table align="center">
 <td align="center">
 <h3>
@@ -857,9 +857,49 @@ In this section, we listed related test cases for feature Warning Users (WU).
 <br>
 
 
-**<h2>Test Results</h2>**
+**<h1>Test Results</h2>**
 
 ***
 
-Test implementations are not yet complete.
+**<h2>Individual Test Results</h2>**
 
+***
+
+Individual Test Results are given in the below.
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/testresults/blob/main/fig1.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+***
+
+**<h2>Summary of Test Results</h2>**
+
+***
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/testresults/blob/main/fig2.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
+
+We have operated 29 test cases and all test cases are passed. Therefore, exit criteria is provided.
+
+***
+
+**<h2>Exit Criteria</h2>**
+
+***
+
+We executed test cases which are given in the above table. All of test cases are passed. Software development process is completed within the estimated timeline successfully. Therefore, exit criteria is provided.
+
+<br>
+
+<div align ="center" ><img src="https://github.com/eylulceng/testresults/blob/main/fig3.png" alt="HTML tutorial"> 
+<br>
+</div>
+<br>
