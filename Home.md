@@ -23,6 +23,7 @@ You can read all the documentation and follow the preparation process of our pro
 * [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/Reports/CENG408_Report.pdf)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/Reports/KASIF_Poster.pdf)
 * [Demo Link of our CENG 408 Project](https://youtu.be/WloG2yFSjNI)
+* [CENG 408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Vehicle/blob/main/Reports/CENG408_Presentation_Group_7.pptx)
 
 ***
 ## Team Members
